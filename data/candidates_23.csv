@@ -1,0 +1,24 @@
+id,formula,set,class,space_group,natoms_conventional,natoms,gap_sentence_in_prompt,pbesol_ehull_eV_atom,pbesol_gap_eV,passes_screening_rule,hse06_gap_eV,cif
+poly_033,ZnSnN2,polymorph,new polymorph,Pmc2_1,8,8,False,0.0003,0.0592,False,,candidates_23/poly_033_ZnSnN2.cif
+poly_005,CuBiS2,polymorph,new polymorph,P2_12_12_1,16,16,True,0.0069,0.5435,True,1.1544,candidates_23/poly_005_CuBiS2.cif
+poly_022,ZnCu2SnS4,polymorph,new polymorph,Cmc2_1,32,32,False,0.0082,0.0692,False,,candidates_23/poly_022_ZnCu2SnS4.cif
+eqf_poly_004,BiSI,polymorph,new polymorph,Pnma,12,12,False,0.0084,1.552,False,,candidates_23/eqf_poly_004_BiSI.cif
+poly_000,BiSI,polymorph,new polymorph,F-43m,48,12,True,0.0118,1.8895,False,,candidates_23/poly_000_BiSI.cif
+poly_024,SrZrS3,polymorph,new polymorph,Cmcm,20,10,False,0.015,0.4287,True,1.4114,candidates_23/poly_024_SrZrS3.cif
+poly_002,Cu3SbS4,polymorph,new polymorph,P6_3mc,16,32,True,0.0156,0.0,False,,candidates_23/poly_002_Cu3SbS4.cif
+poly_029,ZnGeN2,polymorph,new polymorph,Pmc2_1,8,8,False,0.0227,1.2716,False,,candidates_23/poly_029_ZnGeN2.cif
+poly_019,SbSI,polymorph,new polymorph,P2_1/m,6,6,False,0.028,1.3813,False,,candidates_23/poly_019_SbSI.cif
+poly_030,ZnSiP2,polymorph,new polymorph,Pmc2_1,8,8,False,0.0307,0.6239,True,1.5166,candidates_23/poly_030_ZnSiP2.cif
+poly_031,CuSbSe2,polymorph,new polymorph,C2/m,16,8,False,0.0342,0.1587,False,,candidates_23/poly_031_CuSbSe2.cif
+poly_011,Sb2S3,polymorph,new polymorph,Pmc2_1,20,20,True,0.0371,1.1084,False,,candidates_23/poly_011_Sb2S3.cif
+poly_034,BaCu2SnS4,polymorph,new polymorph,Pna2_1,32,32,False,0.0734,0.7428,True,1.7947,candidates_23/poly_034_BaCu2SnS4.cif
+abs_040,CaTiN2,family,new polymorph,P2_1/c,16,16,False,-0.0715,1.0356,False,,candidates_23/abs_040_CaTiN2.cif
+abs_023,SrSi(AgS2)2,family,new prototype,P2_1/c,32,32,True,-0.0185,1.5028,False,,candidates_23/abs_023_SrSi(AgS2)2.cif
+abs_031,SrBiS2I,family,new prototype,Pnma,20,20,False,-0.0103,1.7783,False,,candidates_23/abs_031_SrBiS2I.cif
+eqf_abs_000,BiSeBr,family,new polymorph,C2/m,12,6,True,-0.0033,1.1401,False,,candidates_23/eqf_abs_000_BiSeBr.cif
+eqf_abs_002,BaTi(AgS2)2,family,new prototype,Pm,16,16,True,0.0051,1.2946,False,,candidates_23/eqf_abs_002_BaTi(AgS2)2.cif
+abs_009,SbSeCl,family,new prototype,C2/m,12,6,True,0.0055,1.1101,False,,candidates_23/abs_009_SbSeCl.cif
+abs_007,Na2CuSbS3,family,new polymorph,P-1,14,14,True,0.0105,1.3421,False,,candidates_23/abs_007_Na2CuSbS3.cif
+abs_049,SnSbSeI3,family,new prototype,Pnma,24,24,False,0.0233,1.1098,False,,candidates_23/abs_049_SnSbSeI3.cif
+abs_042,BaTi(AgSe2)2,family,new prototype,Pc,16,16,False,0.0586,0.9915,True,1.9087,candidates_23/abs_042_BaTi(AgSe2)2.cif
+abs_050,BaZr(AgSe2)2,family,new prototype,Pm,16,16,False,0.0753,0.8049,True,1.8717,candidates_23/abs_050_BaZr(AgSe2)2.cif

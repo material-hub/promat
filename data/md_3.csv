@@ -1,0 +1,7 @@
+id,formula,T_K,ps,T_mean_K,rms_avg_A,max_avg_A,same_structure
+poly_024,SrZrS3,300,100,303.7,0.0217,0.0407,True
+poly_024,SrZrS3,600,100,605.5,0.0351,0.0752,True
+poly_034,BaCu2SnS4,300,100,301.8,0.5116,2.1328,False
+poly_034,BaCu2SnS4,600,100,604.9,0.3731,1.8362,False
+abs_050,BaZrAg2Se4,300,100,300.4,0.5223,1.8869,False
+abs_050,BaZrAg2Se4,600,100,594.3,0.4941,1.9689,False

@@ -1,0 +1,10 @@
+torch
+transformers>=5.12
+peft
+trl
+datasets
+accelerate
+pymatgen
+pymatviz
+matplotlib
+pandas

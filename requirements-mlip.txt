@@ -1,0 +1,8 @@
+# plus the GGNN code of EquFlashV2 (https://github.com/SamsungDS/GGNN) and its PyTorch
+ase
+pymatgen
+phonopy
+seekpath
+pandas
+pymatviz
+matplotlib

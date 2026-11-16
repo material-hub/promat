@@ -1,0 +1,4 @@
+id,formula,spacegroup,lambda_min_GPa,K_VRH_GPa,G_VRH_GPa,E_VRH_GPa,born_stable
+poly_024,SrZrS3,Cmcm,25.46,65.37,36.29,91.87,True
+poly_034,BaCu2SnS4,Pna2_1,10.14,26.25,13.77,35.15,True
+abs_050,BaZrAg2Se4,Pm,8.96,24.92,10.3,27.15,True

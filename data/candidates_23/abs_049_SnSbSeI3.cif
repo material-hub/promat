@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_SnSbSeI3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.19798396
+_cell_length_b   14.37860303
+_cell_length_c   16.30342485
+_cell_angle_alpha   90.00112508
+_cell_angle_beta   90.00001953
+_cell_angle_gamma   90.00038890
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SnSbSeI3
+_chemical_formula_sum   'Sn4 Sb4 Se4 I12'
+_cell_volume   984.09338999
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.22896796  0.33568700  0.09029100  1
+  Sn  Sn1  1  0.72893192  0.22479205  0.32846104  1
+  Sn  Sn2  1  0.72883170  0.83572907  0.82853711  1
+  Sn  Sn3  1  0.22885377  0.72481302  0.59038910  1
+  Sb  Sb4  1  0.22893083  0.84478002  0.29067607  1
+  Sb  Sb5  1  0.72896994  0.71569004  0.12823503  1
+  Sb  Sb6  1  0.72925373  0.34480808  0.62813706  1
+  Sb  Sb7  1  0.22923775  0.21568803  0.79059910  1
+  Se  Se8  1  0.22921378  0.39035004  0.73325410  1
+  Se  Se9  1  0.72921681  0.17009106  0.68547006  1
+  Se  Se10  1  0.72898888  0.89035005  0.18558104  1
+  Se  Se11  1  0.22895189  0.67009601  0.23334604  1
+  I  I12  1  0.22884972  0.67982903  0.77159411  1
+  I  I13  1  0.72885075  0.88072905  0.64731009  1
+  I  I14  1  0.72896797  0.17981105  0.14721000  1
+  I  I15  1  0.22895792  0.38072103  0.27151403  1
+  I  I16  1  0.22921282  0.27315703  0.49857005  1
+  I  I17  1  0.72927866  0.28736107  0.92018011  1
+  I  I18  1  0.72897081  0.77314206  0.42029806  1
+  I  I19  1  0.22891965  0.78737404  0.99869213  1
+  I  I20  1  0.22898284  0.06511503  0.34025703  1
+  I  I21  1  0.72893795  0.49539605  0.07846401  1
+  I  I22  1  0.72886477  0.56510506  0.57858007  1
+  I  I23  1  0.22885170  0.99538605  0.84035314  1

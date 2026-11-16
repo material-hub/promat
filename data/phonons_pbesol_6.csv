@@ -1,0 +1,7 @@
+id,formula,natom_primitive,min_band_THz,min_mesh_THz,max_THz,dynamically_stable
+poly_024,SrZrS3,10,0.0,0.1164,12.298,True
+poly_005,CuBiS2,16,-0.3882,-0.3598,10.154,False
+poly_030,ZnSiP2,8,-0.3032,-0.2497,15.646,False
+poly_034,BaCu2SnS4,32,-0.0719,-0.0453,11.376,True
+abs_050,BaZrAg2Se4,16,-0.0546,-0.0475,8.755,True
+abs_042,BaTiAg2Se4,16,-0.1065,-0.0959,10.821,False
