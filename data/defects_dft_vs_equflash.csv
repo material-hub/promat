@@ -1,11 +1,16 @@
 id,formula,defect,Ef_pbesol_eV,Ef_equflashv2_eV
+poly_024,SrZrS3,int_S_s8,1.147,1.315
 poly_024,SrZrS3,int_Zr_s3,-1.065,-0.678
+poly_024,SrZrS3,sub_S_Sr,5.657,5.424
 poly_024,SrZrS3,sub_Zr_Sr,1.457,1.858
 poly_024,SrZrS3,vac_S_s2,2.498,2.462
 poly_024,SrZrS3,vac_Sr,6.522,5.525
+poly_034,BaCu2SnS4,int_Cu_s7,-0.298,0.299
 poly_034,BaCu2SnS4,sub_Sn_Cu_s2,-0.296,0.54
 poly_034,BaCu2SnS4,vac_Cu_s2,-0.424,0.269
+poly_034,BaCu2SnS4,vac_S_s2,0.221,0.943
 abs_050,BaZrAg2Se4,int_Ag,0.991,0.26
 abs_050,BaZrAg2Se4,int_Se_s14,0.076,0.084
+abs_050,BaZrAg2Se4,sub_Ag_Ba,5.009,4.662
 abs_050,BaZrAg2Se4,sub_Se_Ag_s2,0.409,0.397
 abs_050,BaZrAg2Se4,vac_Ag_s2,0.248,0.231
