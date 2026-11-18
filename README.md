@@ -37,6 +37,8 @@ The six notebooks form one chain. Each one reads the `results/` folder written b
 | `05_candidates_23` | The EquFlashV2 hull and copy test of the strict flow on the answers of notebook 04, the 23 PBEsol candidates of Table S3, the screening rule (PBEsol gap 0.4–1.0 eV, E_hull ≤ 0.1 eV/atom) that gives the six of Table II, their HSE06 gaps and structures | `04_hull.csv`, `data/` | `results/05_screened_6.csv` |
 | `06_phonons_elastic_md` | PBEsol phonons of the six and the three dynamically stable compounds, then the EquFlashV2 elastic tensor with the Born criterion and Langevin molecular dynamics of Cmcm SrZrS₃, the elastic, defect (with the PBEsol check) and molecular-dynamics results of all three, and a comparison with the paper | `05_screened_6.csv`, `data/` | `results/06_stable_3.csv`, `06_SrZrS3/` |
 
+A separate notebook, `structure_matching_SrZrS3`, shows the novelty check of the paper for one candidate: the PBEsol-relaxed Cmcm SrZrS₃ is compared with pymatgen `StructureMatcher` at the default tolerances (ltol 0.2, stol 0.3, angle 5°) and the loose tolerances (ltol 0.3, stol 0.5, angle 10°) with every SrZrS₃ crystal of the Materials Project, Alex-MP-20, LeMat-Bulk, Alexandria PBE, Alexandria PBEsol and OQMD (none matches) and of NOMAD (two entries match), from `data/structure_matching/SrZrS3_references.json`. It runs on a CPU.
+
 Notebooks 02 and 03 need a GPU with 40 GB; 04 and 06 need a GPU for EquFlashV2; 01 and 05 run on a CPU. The default paths point to ALCF Eagle, where the notebooks run on Polaris with one A100 each. The notebooks are committed with the outputs of one run on Polaris, so each one shows its tables and plots without being run again.
 
 ## Data
