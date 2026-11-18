@@ -1,4 +1,4 @@
-"""Full LoRA fine-tuning run of the paper (notebook 02 at full scale): Gemma 4 12B-it on the rows of notebook 01.
+"""Full LoRA fine-tuning run of the paper (the `finetune_lora` notebook at full scale): Gemma 4 12B-it on the rows of the `mp_training_data` notebook.
 
     accelerate launch --num_processes 4 --mixed_precision bf16 scripts/sft_lora.py --base <gemma-4-12B-it> --data results/01_training_data --out runs/sft
 

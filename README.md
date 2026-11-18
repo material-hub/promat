@@ -26,26 +26,26 @@ The six that pass the screening rule go through PBEsol phonons. The three with n
 
 ## Notebooks
 
-The six notebooks form one chain. Each one reads the `results/` folder written by the one before it, so run them in order from the `notebooks/` folder.
+The six notebooks form one chain. Each one reads the `results/` folder written by the one before it, so run them from the `notebooks/` folder in the order of the table below.
 
 | Notebook | What it does | Reads | Writes |
 |---|---|---|---|
-| `01_mp_training_data` | Downloads the Materials Project release of 25 September 2025 from its public S3 bucket, applies the selection rule (40 sites or fewer, E_hull ≤ 0.1 eV/atom, ordered), splits by chemical system and writes the prompt and answer rows | — | `results/01_mp_raw/`, `01_mp_index.csv`, `01_training_data/` |
-| `02_finetune_lora` | LoRA fine-tuning of Gemma 4 12B on a sample of the rows with the paper's settings (r = 16, α = 32, learning rate 2e-4) | `01_training_data/` | `results/02_lora_sample/` |
-| `03_generate_crystals` | Polymorph prompts in space groups MP does not hold, sampling with the paper's checkpoint (T = 1.0, p = 0.9, eight answers), decoding and a first check, with MatterViz views | `01_mp_index.csv` | `results/03_generated/` |
-| `04_equflash_hull` | EquFlashV2 relaxation of the answers and of the MP reference phases, energy above hull, novelty against MP | `03_generated/`, `01_mp_raw/` | `results/04_relaxed/`, `04_hull.csv` |
-| `05_candidates_23` | The EquFlashV2 hull and copy test of the strict flow on the answers of notebook 04, the 23 PBEsol candidates of Table S3, the screening rule (PBEsol gap 0.4–1.0 eV, E_hull ≤ 0.1 eV/atom) that gives the six of Table II, their HSE06 gaps and structures | `04_hull.csv`, `data/` | `results/05_screened_6.csv` |
-| `06_phonons_elastic_md` | PBEsol phonons of the six and the three dynamically stable compounds, then the EquFlashV2 elastic tensor with the Born criterion and Langevin molecular dynamics of Cmcm SrZrS₃, the elastic, defect (with the PBEsol check) and molecular-dynamics results of all three, and a comparison with the paper | `05_screened_6.csv`, `data/` | `results/06_stable_3.csv`, `06_SrZrS3/` |
+| `mp_training_data` | Downloads the Materials Project release of 25 September 2025 from its public S3 bucket, applies the selection rule (40 sites or fewer, E_hull ≤ 0.1 eV/atom, ordered), splits by chemical system and writes the prompt and answer rows | — | `results/01_mp_raw/`, `01_mp_index.csv`, `01_training_data/` |
+| `finetune_lora` | LoRA fine-tuning of Gemma 4 12B on a sample of the rows with the paper's settings (r = 16, α = 32, learning rate 2e-4) | `01_training_data/` | `results/02_lora_sample/` |
+| `generate_crystals` | Polymorph prompts in space groups MP does not hold, sampling with the paper's checkpoint (T = 1.0, p = 0.9, eight answers), decoding and a first check, with MatterViz views | `01_mp_index.csv` | `results/03_generated/` |
+| `equflash_hull` | EquFlashV2 relaxation of the answers and of the MP reference phases, energy above hull, novelty against MP | `03_generated/`, `01_mp_raw/` | `results/04_relaxed/`, `04_hull.csv` |
+| `candidates_23` | The EquFlashV2 hull and copy test of the strict flow on the answers of the `equflash_hull` notebook, the 23 PBEsol candidates of Table S3, the screening rule (PBEsol gap 0.4–1.0 eV, E_hull ≤ 0.1 eV/atom) that gives the six of Table II, their HSE06 gaps and structures | `04_hull.csv`, `data/` | `results/05_screened_6.csv` |
+| `phonons_elastic_md` | PBEsol phonons of the six and the three dynamically stable compounds, then the EquFlashV2 elastic tensor with the Born criterion and Langevin molecular dynamics of Cmcm SrZrS₃, the elastic, defect (with the PBEsol check) and molecular-dynamics results of all three, and a comparison with the paper | `05_screened_6.csv`, `data/` | `results/06_stable_3.csv`, `06_SrZrS3/` |
 
-A separate notebook, `structure_matching_SrZrS3`, shows the novelty check of the paper for one candidate: the PBEsol-relaxed Cmcm SrZrS₃ is compared with pymatgen `StructureMatcher` at the default tolerances (ltol 0.2, stol 0.3, angle 5°) and the loose tolerances (ltol 0.3, stol 0.5, angle 10°) with every SrZrS₃ crystal of the Materials Project, Alex-MP-20, LeMat-Bulk, Alexandria PBE, Alexandria PBEsol and OQMD (none matches) and of NOMAD (two entries match), from `data/structure_matching/SrZrS3_references.json`. It runs on a CPU.
+A separate notebook, `structure_matching_SrZrS3`, shows the novelty check of the paper for one candidate: the PBEsol-relaxed Cmcm SrZrS₃ is compared with pymatgen `StructureMatcher` at the default tolerances (ltol 0.2, stol 0.3, angle 5°) and the loose tolerances (ltol 0.3, stol 0.5, angle 10°) with every SrZrS₃ crystal of the Materials Project, Alex-MP-20, LeMat-Bulk, Alexandria PBE, Alexandria PBEsol and OQMD (none matches) and of NOMAD (two entries match), from `data/structure_matching/SrZrS3_references.json`.
 
-Notebooks 02 and 03 need a GPU with 40 GB; 04 and 06 need a GPU for EquFlashV2; 01 and 05 run on a CPU. The default paths point to ALCF Eagle, where the notebooks run on Polaris with one A100 each. The notebooks are committed with the outputs of one run on Polaris, so each one shows its tables and plots without being run again.
+The `finetune_lora` and `generate_crystals` notebooks need a GPU with 40 GB; `equflash_hull` and `phonons_elastic_md` need a GPU for EquFlashV2; `mp_training_data`, `candidates_23` and `structure_matching_SrZrS3` run on a CPU. The default paths point to ALCF Eagle, where the notebooks run on Polaris with one A100 each. The notebooks are committed with the outputs of one run on Polaris, so each one shows its tables and plots without being run again.
 
 ## Data
 
 `data/candidates_23.csv` has one row per candidate of Table S3 of the paper, in its order: `id`, `formula`, prompt `set`, novelty `class` (new polymorph or new prototype: no match in the Materials Project, Alex-MP-20, LeMat-Bulk, Alexandria and OQMD, which does not by itself exclude an earlier report; Cmcm SrZrS₃ matches two NOMAD entries of 2023, and its Cmc2₁ variant was computed by Brehm et al., J. Chem. Phys. 140, 224703 (2014), as in Supplementary Note 6 of the paper), `space_group` of the PBEsol structure at 0.1 Å, `natoms_conventional` (atoms of its conventional cell at 0.1 Å, as in the tables of the paper), `natoms` (atoms of the PBEsol cell), `gap_sentence_in_prompt`, `pbesol_ehull_eV_atom` (against the 263 Materials Project phases of these chemical systems computed with PBEsol, a lower bound since further Materials Project phases of these systems lie outside this set), `pbesol_gap_eV`, `passes_screening_rule`, `hse06_gap_eV` (the six that pass) and `cif`. `data/candidates_23/` holds the PBEsol structures (Quantum ESPRESSO 7.4.1, PseudoDojo norm-conserving pseudopotentials, 100/400 Ry, cell and positions relaxed).
 
-Five smaller files hold the results that notebook 06 reads:
+Five smaller files hold the results that the `phonons_elastic_md` notebook reads:
 
 - `data/phonons_pbesol_6.csv`: lowest PBEsol phonon frequency on the band path and on the 24×24×24 mesh, highest frequency and dynamical stability (no frequency below −0.1 THz) of the six.
 - `data/elastic_3.csv`: lowest eigenvalue of the relaxed-ion EquFlashV2 elastic tensor and the Voigt–Reuss–Hill bulk, shear and Young moduli of the three stable compounds, with the space group of the EquFlashV2 cell at a tolerance of 0.1 Å.
@@ -63,14 +63,14 @@ Five smaller files hold the results that notebook 06 reads:
 
 Two Python environments are used, because EquFlashV2 and the language-model stack pin different versions of PyTorch.
 
-- **llm** (notebooks 02 and 03): Python 3.12, `torch`, `transformers` ≥ 5.12, `peft`, `trl`, `datasets`, `pymatgen`, `pymatviz`, `matplotlib`.
-- **mlip** (notebooks 01, 04, 05 and 06): Python 3.12 with the EquFlashV2 environment of GGNN, plus `pymatgen`, `phonopy`, `seekpath`, `pandas`, `pymatviz`, `matplotlib`.
+- **llm** (the `finetune_lora` and `generate_crystals` notebooks): Python 3.12, `torch`, `transformers` ≥ 5.12, `peft`, `trl`, `datasets`, `pymatgen`, `pymatviz`, `matplotlib`.
+- **mlip** (the `mp_training_data`, `equflash_hull`, `candidates_23` and `phonons_elastic_md` notebooks): Python 3.12 with the EquFlashV2 environment of GGNN, plus `pymatgen`, `phonopy`, `seekpath`, `pandas`, `pymatviz`, `matplotlib`.
 
 Paths to the models are read from environment variables, with the Eagle paths as defaults:
 
 | Variable | Meaning |
 |---|---|
-| `PROMAT_BASE` | Gemma 4 12B instruction model (base of notebook 02) |
+| `PROMAT_BASE` | Gemma 4 12B instruction model (base of the `finetune_lora` notebook) |
 | `PROMAT_MODEL` | the fine-tuned checkpoint used for the absorber search (merged adapter after 30 preference steps) |
 | `PROMAT_ADAPTER` | optional adapter on top of `PROMAT_MODEL`, e.g. `../results/02_lora_sample` |
 | `EQUFLASH_HOME` | folder with `GGNN/` (https://github.com/SamsungDS/GGNN) and `ckpt/equflashv2-45M-oam.pt` |
