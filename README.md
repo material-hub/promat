@@ -31,6 +31,10 @@ polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
 
 Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals.
 
+![PROMAT writing the Cmcm SrZrS3 answer](docs/generation.gif)
+
+The answer for Cmcm SrZrS₃ (`polymorph_02726` in `data/generated_answers.jsonl.gz`); each atom appears when its coordinate line is written.
+
 ## Repository layout
 
 ```
@@ -42,6 +46,7 @@ promat/
 |-- promat/                         formatb.py (crystal <-> text), data.py (training rows)
 |-- scripts/                        sft_lora.py, dpo_lora.py, generate_vllm.py, merge_lora.py
 |-- notebooks/                      eight notebooks, committed with outputs
+|-- docs/                           generation.gif
 `-- data/
     |-- generated_answers.jsonl.gz  all 21,568 answers
     |-- new_354/  new_354.csv       the 354 new structures
