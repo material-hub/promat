@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use PROMAT, its adapters or its data, please cite the paper below."
+title: "PROMAT"
+abstract: "A Gemma 4 12B language model fine-tuned to write crystal structures as text, with the generated structures and screening data of a solar-absorber search."
+type: software
+authors:
+  - family-names: Rahman
+    given-names: Md Habibur
+  - family-names: Ahmad
+    given-names: Ahmad
+version: "1.0"
+license: Apache-2.0
+repository-code: "https://github.com/material-hub/promat"
+keywords:
+  - crystal structure generation
+  - large language model
+  - solar absorber
+preferred-citation:
+  type: article
+  title: "Fine-Tuned Large Language Model Guides the Discovery of a Defect-Tolerant SrZrS3 Solar Absorber"
+  authors:
+    - family-names: Rahman
+      given-names: Md Habibur
+    - family-names: Ahmad
+      given-names: Ahmad

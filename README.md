@@ -1,5 +1,7 @@
 # PROMAT
 
+[![tests](https://github.com/material-hub/promat/actions/workflows/tests.yml/badge.svg)](https://github.com/material-hub/promat/actions/workflows/tests.yml)
+
 PROMAT is a text-based crystal generator: the Gemma 4 12B language model, fine-tuned with low-rank adapters on 110,728 Materials Project crystals, writes a crystal as lattice parameters, elements and fractional coordinates. This repository holds the code, the notebooks, the adapters and the structures of the paper's solar-absorber search.
 
 ## Framework
@@ -31,9 +33,9 @@ polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
 
 Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals.
 
-![PROMAT writing the Cmcm SrZrS3 answer](docs/generation.gif)
+![PROMAT writing, relaxing and checking the Cmcm SrZrS3 answer](docs/generation.gif)
 
-The answer for Cmcm SrZrS₃ (`polymorph_02726` in `data/generated_answers.jsonl.gz`); each atom appears when its coordinate line is written.
+The answer for Cmcm SrZrS₃ (`polymorph_02726` in `data/generated_answers.jsonl.gz`), written token by token, relaxed with EquFlashV2 (FIRE with a cell filter, 47 steps) and followed by the checks of the paper.
 
 ## Repository layout
 
@@ -41,9 +43,13 @@ The answer for Cmcm SrZrS₃ (`polymorph_02726` in `data/generated_answers.jsonl
 promat/
 |-- README.md
 |-- LICENSE
+|-- CITATION.cff                    citation of the software and the paper
+|-- pyproject.toml                  the promat package and the test settings
 |-- requirements-llm.txt            fine-tuning and generation
 |-- requirements-mlip.txt           EquFlashV2 notebooks
+|-- .github/workflows/tests.yml     runs the tests on every push
 |-- promat/                         formatb.py (crystal <-> text), data.py (training rows)
+|-- tests/                          unit tests and checks of the released data
 |-- scripts/                        sft_lora.py, dpo_lora.py, generate_vllm.py, merge_lora.py
 |-- notebooks/                      eight notebooks, committed with outputs
 |-- docs/                           generation.gif
@@ -58,7 +64,21 @@ promat/
 
 The adapters are attached to release v1.0 (see Model).
 
-## Notebooks
+<details>
+<summary><h2>Installation and tests</h2></summary>
+
+```bash
+git clone https://github.com/material-hub/promat && cd promat
+pip install -e ".[test]"    # the promat package, pymatgen and pytest
+pytest                      # a few seconds on a CPU
+```
+
+The tests check the crystal text format (`promat/formatb.py`), the training rows (`promat/data.py`) and the released data: the counts 21,568, 21,539, 14,928, 1,805 and 354 of the paper, the 354 structure files, the six absorbers and the three dynamically stable compounds. GitHub Actions runs them with Python 3.11, 3.12 and 3.13 on every push.
+
+</details>
+
+<details>
+<summary><h2>Notebooks</h2></summary>
 
 The first six form a chain: run them from `notebooks/` in this order, each one reads the `results/` folder of the one before. `structure_matching` and `screening_funnel` read only `data/`. All are committed with the outputs of one run.
 
@@ -75,7 +95,10 @@ The first six form a chain: run them from `notebooks/` in this order, each one r
 
 `finetune_lora` and `generate_crystals` need a GPU with 40 GB, `equflash_hull` and `phonons_elastic_md` need a GPU for EquFlashV2, and the others run on a CPU.
 
-## Data
+</details>
+
+<details>
+<summary><h2>Data</h2></summary>
 
 - `data/generated_answers.jsonl.gz`: all 21,568 answers of the two prompt sets, one JSON row each, with the prompt and its seed, the answer text, validity, the EquFlashV2 energy above hull and relaxed cell, and a flag for the 354 new structures.
 - `data/new_354/` and `data/new_354.csv`: the 354 generated structures absent from the five databases, as EquFlashV2-relaxed cells, with formula, prompt set, class (new polymorph or new prototype), space group at 0.1 Å, EquFlashV2 E_hull and the id of the PBEsol candidate where one exists.
@@ -85,7 +108,10 @@ The first six form a chain: run them from `notebooks/` in this order, each one r
 
 A structure absent from these databases can have an earlier report: Cmcm SrZrS₃ matches two NOMAD entries (Supplementary Note 6 of the paper).
 
-## Model
+</details>
+
+<details>
+<summary><h2>Model</h2></summary>
 
 The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, each merged before the next one is applied. The adapters are attached to release v1.0 of this repository.
 
@@ -97,7 +123,10 @@ The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, e
 
 `python scripts/merge_lora.py --base <model> --lora <adapter folder> --out <merged model>` merges one adapter, so three calls give the model of the paper (23 GB).
 
-## Reproducing the paper
+</details>
+
+<details>
+<summary><h2>Reproducing the paper</h2></summary>
 
 | Result | Where |
 |---|---|
@@ -110,14 +139,27 @@ The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, e
 | Structure matching (Supplementary Note 6) | `structure_matching` |
 | Phonons, elastic tensors, native defects and molecular dynamics of the three stable compounds | `phonons_elastic_md` and the files in `data/` |
 
-## Environments
+</details>
+
+<details>
+<summary><h2>Environments</h2></summary>
 
 - **llm** (`finetune_lora`, `generate_crystals`, `scripts/`): `requirements-llm.txt`; `scripts/generate_vllm.py` also needs `vllm`.
 - **mlip** (the other notebooks): `requirements-mlip.txt` and the EquFlashV2 environment of GGNN (https://github.com/SamsungDS/GGNN).
 
 Model paths are read from the environment variables `PROMAT_BASE` (Gemma 4 12B), `PROMAT_MODEL` (the merged model), `PROMAT_ADAPTER` (an optional adapter) and `EQUFLASH_HOME` (folder with `GGNN/` and `ckpt/equflashv2-45M-oam.pt`). The Materials Project data come from its public release files, with no API key.
 
-## References
+</details>
+
+<details>
+<summary><h2>Citation</h2></summary>
+
+`CITATION.cff` gives the citation of this repository and of the paper.
+
+</details>
+
+<details>
+<summary><h2>References</h2></summary>
 
 The databases, models and software used in this work. Click a group to open it.
 
@@ -224,6 +266,11 @@ The databases, models and software used in this work. Click a group to open it.
 
 </details>
 
-## Licence
+</details>
+
+<details>
+<summary><h2>Licence</h2></summary>
 
 The code and the adapters are released under the Apache License 2.0 (`LICENSE`), the licence of Gemma 4. The files in `data/` are released under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+</details>

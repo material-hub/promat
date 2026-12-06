@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promat"
+version = "1.0"
+description = "PROMAT: a fine-tuned Gemma 4 language model that writes crystal structures as text"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Md Habibur Rahman" }, { name = "Ahmad Ahmad" }]
+dependencies = []
+
+[project.optional-dependencies]
+structures = ["pymatgen"]
+test = ["pymatgen", "pytest"]
+
+[project.urls]
+Repository = "https://github.com/material-hub/promat"
+
+[tool.setuptools]
+packages = ["promat"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Issues encountered while parsing CIF:UserWarning"]

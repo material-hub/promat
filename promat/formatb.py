@@ -20,6 +20,7 @@ def _frac(x, dp):
 
 
 def encode(abc, angles, species, frac_coords, len_dp=1, ang_dp=0, frac_dp=2):
+    """Write a crystal as answer text: lengths, angles, then an element line and a coordinate line per atom."""
     lines = [" ".join(_num(x, len_dp) for x in abc), " ".join(_num(x, ang_dp) for x in angles)]
     for el, f in zip(species, frac_coords):
         lines += [el, " ".join(_frac(x, frac_dp) for x in f)]
@@ -40,6 +41,7 @@ def _floats(line, what):
 
 
 def decode(text):
+    """Read answer text into a dict of abc, angles, species and frac_coords; raise ValueError on any other layout."""
     lines = [l.strip() for l in text.strip().splitlines()]
     if len(lines) < 4 or len(lines) % 2:
         raise ValueError(f"expected 2 lattice lines plus element/coordinate pairs, got {len(lines)} lines")
@@ -56,11 +58,13 @@ def decode(text):
 
 
 def to_structure(text):
+    """Answer text as a pymatgen Structure."""
     from pymatgen.core import Lattice, Structure
     d = decode(text)
     return Structure(Lattice.from_parameters(*d["abc"], *d["angles"]), d["species"], d["frac_coords"])
 
 
 def to_cif(text):
+    """Answer text as a CIF string (pymatgen CifWriter, four significant figures)."""
     from pymatgen.io.cif import CifWriter
     return str(CifWriter(to_structure(text), significant_figures=4))
