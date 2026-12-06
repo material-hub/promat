@@ -2,21 +2,56 @@
 
 PROMAT is a text-based crystal generator: the Gemma 4 12B language model, fine-tuned with low-rank adapters on 110,728 Materials Project crystals, writes a crystal as lattice parameters, elements and fractional coordinates. This repository holds the code, the notebooks, the adapters and the structures of the paper's solar-absorber search.
 
-## Screening flow
+## Framework
 
-EquFlashV2 is the only machine-learned interatomic potential of the flow (Fig. 2a of the paper).
+```
+Materials Project crystals (110,728)
+   |
+   v
+Gemma 4 12B -> supervised LoRA -> expert iteration -> preference optimization = PROMAT
+   |
+   v
+polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
+   |
+   v  EquFlashV2 relaxation, E_hull <= 0.05 eV/atom
+1,805 near-hull crystals
+   |
+   v  absent from Materials Project, LeMat-Bulk, Alexandria PBE/PBEsol, OQMD
+354 new structures
+   |
+   v  PBEsol relaxation
+23 candidates
+   |
+   v  PBEsol gap 0.4-1.0 eV, E_hull <= 0.1 eV/atom, HSE06 gaps
+6 absorbers
+   |
+   v  PBEsol phonons
+3 stable: SrZrS3, BaCu2SnS4, BaZrAg2Se4 -> defects, elastic tensors, molecular dynamics
+```
 
-| Step | Polymorph prompts | Family prompts | Total |
-|---|---|---|---|
-| Answers decoded into crystals | 4,477 | 17,062 | 21,539 |
-| Valid crystals | 3,346 | 11,582 | 14,928 |
-| EquFlashV2 E_hull ≤ 0.05 eV/atom | 451 | 1,354 | 1,805 |
-| Absent from five databases (Materials Project, LeMat-Bulk, Alexandria PBE, Alexandria PBEsol, OQMD) | 141 | 213 | 354 |
-| PBEsol relaxation | 13 | 10 | 23 |
-| PBEsol gap 0.4–1.0 eV and E_hull ≤ 0.1 eV/atom, HSE06 gaps | 4 | 2 | 6 |
-| Dynamically stable (PBEsol phonons) | 2 | 1 | 3 |
+Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals.
 
-The three dynamically stable compounds are SrZrS₃, BaCu₂SnS₄ and BaZrAg₂Se₄. For these the paper reports elastic tensors, native point defects and molecular dynamics.
+## Repository layout
+
+```
+promat/
+|-- README.md
+|-- LICENSE
+|-- requirements-llm.txt            fine-tuning and generation
+|-- requirements-mlip.txt           EquFlashV2 notebooks
+|-- promat/                         formatb.py (crystal <-> text), data.py (training rows)
+|-- scripts/                        sft_lora.py, dpo_lora.py, generate_vllm.py, merge_lora.py
+|-- notebooks/                      eight notebooks, committed with outputs
+`-- data/
+    |-- generated_answers.jsonl.gz  all 21,568 answers
+    |-- new_354/  new_354.csv       the 354 new structures
+    |-- candidates_23/  candidates_23.csv   PBEsol structures of the 23 candidates
+    |-- phonons_pbesol_6.csv  elastic_3.csv  native_defects_3.csv
+    |-- defects_dft_vs_equflash.csv  md_3.csv   data behind the figures
+    `-- structure_matching/         reference crystals
+```
+
+The adapters are attached to release v1.0 (see Model).
 
 ## Notebooks
 
@@ -69,10 +104,6 @@ The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, e
 | The 23 PBEsol candidates (Table S4) and the six of Table I | `candidates_23`, `data/candidates_23.csv` |
 | Structure matching (Supplementary Note 6) | `structure_matching` |
 | Phonons, elastic tensors, native defects and molecular dynamics of the three stable compounds | `phonons_elastic_md` and the files in `data/` |
-
-## Code
-
-`promat/formatb.py` encodes a crystal as answer text and decodes it back; `promat/data.py` holds the chemical-system split and the training rows. The scripts are listed in the table above.
 
 ## Environments
 
