@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_TiZn(CuSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.06011866
+_cell_length_b   5.73845843
+_cell_length_c   5.64752172
+_cell_angle_alpha   89.97696913
+_cell_angle_beta   90.02123924
+_cell_angle_gamma   90.49856783
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiZn(CuSe2)2
+_chemical_formula_sum   'Ti2 Zn2 Cu4 Se8'
+_cell_volume   390.83029798
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti1  1  0.87216380  0.65360543  0.85336642  1.0
+  Ti  Ti2  1  0.37218130  0.15384011  0.85264779  1.0
+  Zn  Zn1  1  0.87295275  0.15366650  0.85211148  1.0
+  Zn  Zn2  1  0.37300446  0.65386548  0.85387388  1.0
+  Cu  Cu1  1  0.36951883  0.15373099  0.35277303  1.0
+  Cu  Cu2  1  0.86943136  0.65391793  0.35324542  1.0
+  Cu  Cu3  1  0.36958190  0.65296848  0.35277646  1.0
+  Cu  Cu4  1  0.86961472  0.15198119  0.35317923  1.0
+  Se  Se1  1  0.75018935  0.41062706  0.09460770  1.0
+  Se  Se2  1  0.25013194  0.91081513  0.61148621  1.0
+  Se  Se3  1  0.24979994  0.39166287  0.09383267  1.0
+  Se  Se4  1  0.74966724  0.89143126  0.61213268  1.0
+  Se  Se5  1  0.49251164  0.91654963  0.10106620  1.0
+  Se  Se6  1  0.99237400  0.41636604  0.60493429  1.0
+  Se  Se7  1  0.99247124  0.89586531  0.10096464  1.0
+  Se  Se8  1  0.49240553  0.39610660  0.60500192  1.0

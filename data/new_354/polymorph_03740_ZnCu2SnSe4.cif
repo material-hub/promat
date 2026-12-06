@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_ZnCu2SnSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.70228640
+_cell_length_b   7.04673947
+_cell_length_c   8.12758478
+_cell_angle_alpha   89.43519396
+_cell_angle_beta   89.99920015
+_cell_angle_gamma   90.00045313
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnCu2SnSe4
+_chemical_formula_sum   'Zn2 Cu4 Sn2 Se8'
+_cell_volume   383.84121406
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn1  1  0.04693283  0.49651829  0.39728002  1.0
+  Zn  Zn2  1  0.54695747  0.84448382  0.39247455  1.0
+  Cu  Cu1  1  0.53157689  0.83409388  0.89518519  1.0
+  Cu  Cu2  1  0.03156541  0.50690844  0.89457123  1.0
+  Cu  Cu3  1  0.03771935  0.00431531  0.14205920  1.0
+  Cu  Cu4  1  0.53772207  0.33670019  0.64768553  1.0
+  Sn  Sn1  1  0.53858524  0.34126593  0.13648158  1.0
+  Sn  Sn2  1  0.03859593  0.99972175  0.65326975  1.0
+  Se  Se1  1  0.14558459  0.33501776  0.13982788  1.0
+  Se  Se2  1  0.64559277  0.00598823  0.64992151  1.0
+  Se  Se3  1  0.67045221  0.51680497  0.87729273  1.0
+  Se  Se4  1  0.17045989  0.82419284  0.91246028  1.0
+  Se  Se5  1  0.17396061  0.34884527  0.65404647  1.0
+  Se  Se6  1  0.67396304  0.99214926  0.13569648  1.0
+  Se  Se7  1  0.67016026  0.50788004  0.40778657  1.0
+  Se  Se8  1  0.17017146  0.83311403  0.38196104  1.0

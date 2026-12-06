@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_MgZr(CuSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.89985475
+_cell_length_b   6.34017826
+_cell_length_c   6.95671561
+_cell_angle_alpha   90.02619939
+_cell_angle_beta   89.97002644
+_cell_angle_gamma   92.24123667
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgZr(CuSe2)2
+_chemical_formula_sum   'Mg2 Zr2 Cu4 Se8'
+_cell_volume   348.17082282
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg1  1  0.42319327  0.22253713  0.79461350  1.0
+  Mg  Mg2  1  0.65741973  0.74352886  0.29453107  1.0
+  Zr  Zr1  1  0.17816126  0.73460436  0.26702289  1.0
+  Zr  Zr2  1  0.90272460  0.23169945  0.76677064  1.0
+  Cu  Cu1  1  0.13806463  0.62162863  0.65854614  1.0
+  Cu  Cu2  1  0.94257748  0.34441834  0.15835509  1.0
+  Cu  Cu3  1  0.32898529  0.15384856  0.36819596  1.0
+  Cu  Cu4  1  0.75192552  0.81225980  0.86810971  1.0
+  Se  Se1  1  0.39816652  0.50747877  0.46825255  1.0
+  Se  Se2  1  0.68256986  0.45879711  0.96839806  1.0
+  Se  Se3  1  0.15531309  0.00357517  0.61571513  1.0
+  Se  Se4  1  0.92552286  0.96247242  0.11569146  1.0
+  Se  Se5  1  0.65762865  0.00234750  0.60514587  1.0
+  Se  Se6  1  0.42321840  0.96366262  0.10493036  1.0
+  Se  Se7  1  0.89954819  0.50085631  0.46085502  1.0
+  Se  Se8  1  0.18098066  0.46528501  0.96086653  1.0

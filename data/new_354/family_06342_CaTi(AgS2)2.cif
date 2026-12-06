@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CaTi(AgS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.46064450
+_cell_length_b   7.01045440
+_cell_length_c   8.52654024
+_cell_angle_alpha   90.18636016
+_cell_angle_beta   90.43623290
+_cell_angle_gamma   90.05608839
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaTi(AgS2)2
+_chemical_formula_sum   'Ca2 Ti2 Ag4 S8'
+_cell_volume   386.17108750
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca1  1  0.98258168  0.35530659  0.14460109  1.0
+  Ca  Ca2  1  0.48063340  0.22422447  0.64489640  1.0
+  Ti  Ti1  1  0.57894751  0.98843375  0.14484832  1.0
+  Ti  Ti2  1  0.07710161  0.59056548  0.64538456  1.0
+  Ag  Ag1  1  0.54268948  0.55405532  0.36460154  1.0
+  Ag  Ag2  1  0.03744919  0.01568234  0.86904431  1.0
+  Ag  Ag3  1  0.54821688  0.57728565  0.90499822  1.0
+  Ag  Ag4  1  0.05047833  0.00348060  0.40403721  1.0
+  S  S1  1  0.72902823  0.57842032  0.63792036  1.0
+  S  S2  1  0.23083801  0.00017117  0.13818429  1.0
+  S  S3  1  0.73048646  0.68967130  0.14257991  1.0
+  S  S4  1  0.22651846  0.89027253  0.64329874  1.0
+  S  S5  1  0.70053967  0.15501279  0.35763087  1.0
+  S  S6  1  0.19915513  0.42545150  0.85775104  1.0
+  S  S7  1  0.69616702  0.15908822  0.93462098  1.0
+  S  S8  1  0.19716892  0.42087805  0.43460214  1.0

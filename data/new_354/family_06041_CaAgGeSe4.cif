@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_CaAgGeSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.21063319
+_cell_length_b   6.21003263
+_cell_length_c   6.21220126
+_cell_angle_alpha   111.93111323
+_cell_angle_beta   111.93554854
+_cell_angle_gamma   104.64876920
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaAgGeSe4
+_chemical_formula_sum   'Ca1 Ag1 Ge1 Se4'
+_cell_volume   183.47788256
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca1  1  0.70106347  0.45286916  0.05213506  1.0
+  Ag  Ag1  1  0.95157340  0.20317576  0.55228814  1.0
+  Ge  Ge1  1  0.20112034  0.95300056  0.05223833  1.0
+  Se  Se1  1  0.57638442  0.93337676  0.03619998  1.0
+  Se  Se2  1  0.19779428  0.34408041  0.06819771  1.0
+  Se  Se3  1  0.21997950  0.95522459  0.44610883  1.0
+  Se  Se4  1  0.80908450  0.57727269  0.65783185  1.0

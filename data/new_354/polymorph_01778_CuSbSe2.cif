@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CuSbSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.88272561
+_cell_length_b   7.82926874
+_cell_length_c   8.72679038
+_cell_angle_alpha   58.79173474
+_cell_angle_beta   57.90472823
+_cell_angle_gamma   67.78990078
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuSbSe2
+_chemical_formula_sum   'Cu4 Sb4 Se8'
+_cell_volume   386.30220386
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu1  1  0.27543077  0.37775256  0.36339730  1.0
+  Cu  Cu2  1  0.89146996  0.74687246  0.50042989  1.0
+  Cu  Cu3  1  0.26259326  0.87800151  0.87657617  1.0
+  Cu  Cu4  1  0.90989968  0.24434211  0.99246173  1.0
+  Sb  Sb1  1  0.77937820  0.85841305  0.97745934  1.0
+  Sb  Sb2  1  0.30134585  0.32455184  0.01537158  1.0
+  Sb  Sb3  1  0.77329603  0.35755240  0.48110038  1.0
+  Sb  Sb4  1  0.30045957  0.82872892  0.51187467  1.0
+  Se  Se1  1  0.49551439  0.56833605  0.32315624  1.0
+  Se  Se2  1  0.53552179  0.66321507  0.70254910  1.0
+  Se  Se3  1  0.96502357  0.60451694  0.78801296  1.0
+  Se  Se4  1  0.05522113  0.15103737  0.71334515  1.0
+  Se  Se5  1  0.96132433  0.10229884  0.29172970  1.0
+  Se  Se6  1  0.49343278  0.06415727  0.82637300  1.0
+  Se  Se7  1  0.05165843  0.64849850  0.22157771  1.0
+  Se  Se8  1  0.54643024  0.16172513  0.19658513  1.0

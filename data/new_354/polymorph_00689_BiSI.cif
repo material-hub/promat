@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_BiSI
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.32616784
+_cell_length_b   8.72686837
+_cell_length_c   10.14007757
+_cell_angle_alpha   52.40887744
+_cell_angle_beta   54.41307064
+_cell_angle_gamma   60.63669795
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BiSI
+_chemical_formula_sum   'Bi4 S4 I4'
+_cell_volume   464.19237149
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi1  1  0.43095615  0.94894178  0.16254301  1.0
+  Bi  Bi2  1  0.00054384  0.92253615  0.63177084  1.0
+  Bi  Bi3  1  0.00084914  0.42303070  0.13146298  1.0
+  Bi  Bi4  1  0.43127053  0.44948328  0.66221439  1.0
+  S  S1  1  0.18707108  0.18659277  0.97334364  1.0
+  S  S2  1  0.24484852  0.68590318  0.82024279  1.0
+  S  S3  1  0.24478687  0.18540877  0.32062952  1.0
+  S  S4  1  0.18698111  0.68610744  0.47379782  1.0
+  I  I1  1  0.76836847  0.21963965  0.82847556  1.0
+  I  I2  1  0.66352443  0.65174057  0.96582650  1.0
+  I  I3  1  0.66346247  0.15235449  0.46555596  1.0
+  I  I4  1  0.76833742  0.72026121  0.32813700  1.0

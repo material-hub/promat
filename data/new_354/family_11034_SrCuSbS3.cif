@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrCuSbS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.06656591
+_cell_length_b   7.55026180
+_cell_length_c   9.51932763
+_cell_angle_alpha   83.89340610
+_cell_angle_beta   101.47423742
+_cell_angle_gamma   105.22349732
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrCuSbS3
+_chemical_formula_sum   'Sr2 Cu2 Sb2 S6'
+_cell_volume   275.93179898
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr1  1  0.38274963  0.85185505  0.66627080  1.0
+  Sr  Sr2  1  0.59463557  0.69291308  0.20638373  1.0
+  Cu  Cu1  1  0.08874881  0.43884160  0.48332385  1.0
+  Cu  Cu2  1  0.88791049  0.10580170  0.38944803  1.0
+  Sb  Sb1  1  0.28024197  0.18569934  0.10539030  1.0
+  Sb  Sb2  1  0.69704464  0.35928431  0.76721990  1.0
+  S  S1  1  0.69723783  0.59070923  0.54801098  1.0
+  S  S2  1  0.27967057  0.95406909  0.32457560  1.0
+  S  S3  1  0.96420166  0.39437740  0.24021375  1.0
+  S  S4  1  0.01325201  0.15057140  0.63248351  1.0
+  S  S5  1  0.32542469  0.53472334  0.89448676  1.0
+  S  S6  1  0.65188212  0.01015439  0.97819275  1.0

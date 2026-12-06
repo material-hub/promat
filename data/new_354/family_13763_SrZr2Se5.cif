@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_SrZr2Se5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.06638187
+_cell_length_b   7.06638885
+_cell_length_c   16.30734514
+_cell_angle_alpha   90.00016549
+_cell_angle_beta   89.99983449
+_cell_angle_gamma   147.87396246
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrZr2Se5
+_chemical_formula_sum   'Sr2 Zr4 Se10'
+_cell_volume   433.02477974
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr1  1  0.23583410  0.60283222  0.72337536  1.0
+  Sr  Sr2  1  0.15089765  0.68778147  0.22337521  1.0
+  Zr  Zr1  1  0.98790036  0.85079971  0.57139070  1.0
+  Zr  Zr2  1  0.39887286  0.43982996  0.37534627  1.0
+  Zr  Zr3  1  0.39887360  0.43982953  0.07139936  1.0
+  Zr  Zr4  1  0.98790049  0.85080002  0.87536281  1.0
+  Se  Se1  1  0.91037513  0.92829137  0.72337254  1.0
+  Se  Se2  1  0.47635565  0.36232178  0.22337773  1.0
+  Se  Se3  1  0.61748765  0.22119657  0.60454880  1.0
+  Se  Se4  1  0.76925913  0.06942934  0.34220185  1.0
+  Se  Se5  1  0.76925738  0.06943132  0.10455039  1.0
+  Se  Se6  1  0.61748821  0.22119626  0.84220092  1.0
+  Se  Se7  1  0.03513595  0.80355766  0.03646050  1.0
+  Se  Se8  1  0.35161192  0.48707384  0.91027852  1.0
+  Se  Se9  1  0.35161229  0.48707316  0.53647163  1.0
+  Se  Se10  1  0.03513764  0.80355578  0.41028743  1.0

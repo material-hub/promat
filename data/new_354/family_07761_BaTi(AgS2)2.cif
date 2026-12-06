@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_BaTi(AgS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.18058626
+_cell_length_b   6.90656903
+_cell_length_c   9.00703713
+_cell_angle_alpha   89.99999550
+_cell_angle_beta   89.99999945
+_cell_angle_gamma   89.99999942
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaTi(AgS2)2
+_chemical_formula_sum   'Ba2 Ti2 Ag4 S8'
+_cell_volume   446.68792632
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba1  1  0.68984341  0.93599512  0.93099999  1.0
+  Ba  Ba2  1  0.18984334  0.56300498  0.43100001  1.0
+  Ti  Ti1  1  0.45973080  0.45365851  0.93100002  1.0
+  Ti  Ti2  1  0.95972881  0.04534162  0.43100008  1.0
+  Ag  Ag1  1  0.22206810  0.98834165  0.16366263  1.0
+  Ag  Ag2  1  0.22206823  0.98834156  0.69833730  1.0
+  Ag  Ag3  1  0.72206814  0.51065839  0.19833730  1.0
+  Ag  Ag4  1  0.72206823  0.51065846  0.66366270  1.0
+  S  S1  1  0.27288401  0.11609939  0.43099997  1.0
+  S  S2  1  0.30389219  0.16520066  0.93100007  1.0
+  S  S3  1  0.39975729  0.64787403  0.13093607  1.0
+  S  S4  1  0.39975737  0.64787410  0.73106384  1.0
+  S  S5  1  0.77288235  0.38290090  0.93100002  1.0
+  S  S6  1  0.80389263  0.33379872  0.43099999  1.0
+  S  S7  1  0.89975755  0.85112593  0.23106390  1.0
+  S  S8  1  0.89975751  0.85112604  0.63093612  1.0

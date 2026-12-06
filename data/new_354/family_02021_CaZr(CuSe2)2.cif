@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CaZr(CuSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.38267158
+_cell_length_b   7.51569248
+_cell_length_c   8.07085019
+_cell_angle_alpha   90.00186278
+_cell_angle_beta   56.62948363
+_cell_angle_gamma   90.00174198
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaZr(CuSe2)2
+_chemical_formula_sum   'Ca2 Zr2 Cu4 Se8'
+_cell_volume   373.98695453
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca1  1  0.25207816  0.38460968  0.47876408  1.0
+  Ca  Ca2  1  0.75206348  0.63902380  0.97876736  1.0
+  Zr  Zr1  1  0.77321205  0.14764985  0.45676560  1.0
+  Zr  Zr2  1  0.27323071  0.87597626  0.95676934  1.0
+  Cu  Cu1  1  0.62431057  0.55673506  0.63701187  1.0
+  Cu  Cu2  1  0.12425823  0.46688348  0.13701772  1.0
+  Cu  Cu3  1  0.89109396  0.75300353  0.34338482  1.0
+  Cu  Cu4  1  0.39108393  0.27063489  0.84337751  1.0
+  Se  Se1  1  0.77571653  0.32391684  0.74501561  1.0
+  Se  Se2  1  0.27570274  0.69969740  0.24502318  1.0
+  Se  Se3  1  0.21762600  0.57435230  0.81040404  1.0
+  Se  Se4  1  0.71764976  0.44926792  0.31038462  1.0
+  Se  Se5  1  0.84738692  0.95024320  0.13471083  1.0
+  Se  Se6  1  0.34737773  0.07336872  0.63470989  1.0
+  Se  Se7  1  0.23360401  0.17137189  0.18994097  1.0
+  Se  Se8  1  0.73360517  0.85226506  0.68995264  1.0

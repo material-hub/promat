@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_BaAgSbS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.61242576
+_cell_length_b   8.56871148
+_cell_length_c   8.45207432
+_cell_angle_alpha   91.50900926
+_cell_angle_beta   92.78061319
+_cell_angle_gamma   98.91003818
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaAgSbS3
+_chemical_formula_sum   'Ba2 Ag2 Sb2 S6'
+_cell_volume   329.43392090
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba1  1  0.35727048  0.63169721  0.26442053  1.0
+  Ba  Ba2  1  0.80822105  0.14197097  0.44224648  1.0
+  Ag  Ag1  1  0.28781263  0.89219542  0.70433119  1.0
+  Ag  Ag2  1  0.87768627  0.88146900  0.00233598  1.0
+  Sb  Sb1  1  0.39654180  0.23065111  0.00013363  1.0
+  Sb  Sb2  1  0.76897263  0.54301618  0.70653626  1.0
+  S  S1  1  0.47406450  0.67518024  0.89335816  1.0
+  S  S2  1  0.69143563  0.09848714  0.81330730  1.0
+  S  S3  1  0.36438153  0.39124743  0.53999475  1.0
+  S  S4  1  0.80111335  0.38241768  0.16666954  1.0
+  S  S5  1  0.89593327  0.76580775  0.51394903  1.0
+  S  S6  1  0.26956683  0.00785985  0.19271716  1.0

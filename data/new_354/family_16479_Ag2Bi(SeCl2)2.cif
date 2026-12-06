@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ag2Bi(SeCl2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95903030
+_cell_length_b   7.48153215
+_cell_length_c   11.65432504
+_cell_angle_alpha   101.09224999
+_cell_angle_beta   106.34360037
+_cell_angle_gamma   119.21425712
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ag2Bi(SeCl2)2
+_chemical_formula_sum   'Ag2 Bi1 Se2 Cl4'
+_cell_volume   265.76468316
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag1  1  0.66159165  0.78901211  0.81212083  1.0
+  Ag  Ag2  1  0.62419637  0.56353942  0.01169181  1.0
+  Bi  Bi1  1  0.17091727  0.18066871  0.41353188  1.0
+  Se  Se1  1  0.54287336  0.04016321  0.95563028  1.0
+  Se  Se2  1  0.74705387  0.31410311  0.87072001  1.0
+  Cl  Cl1  1  0.58870850  0.80180715  0.18955275  1.0
+  Cl  Cl2  1  0.73711858  0.55965351  0.63993556  1.0
+  Cl  Cl3  1  0.59597901  0.00656317  0.51563889  1.0
+  Cl  Cl4  1  0.75256140  0.35948964  0.31417798  1.0

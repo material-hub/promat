@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_SnSb2(SBr2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.80832429
+_cell_length_b   9.80893282
+_cell_length_c   10.74933097
+_cell_angle_alpha   52.30258571
+_cell_angle_beta   52.30648083
+_cell_angle_gamma   24.28314891
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SnSb2(SBr2)2
+_chemical_formula_sum   'Sn1 Sb2 S2 Br4'
+_cell_volume   331.84809794
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn1  1  0.05870469  0.57712681  0.72746618  1.0
+  Sb  Sb1  1  0.29437536  0.82900111  0.07948651  1.0
+  Sb  Sb2  1  0.80762115  0.34009262  0.37605000  1.0
+  S  S1  1  0.24876393  0.70011425  0.38320546  1.0
+  S  S2  1  0.93498184  0.38722113  0.07238244  1.0
+  Br  Br1  1  0.47246657  0.90527130  0.34590875  1.0
+  Br  Br2  1  0.72965524  0.16363274  0.10977547  1.0
+  Br  Br3  1  0.65238354  0.19007409  0.75061974  1.0
+  Br  Br4  1  0.44504769  0.98346591  0.70510546  1.0

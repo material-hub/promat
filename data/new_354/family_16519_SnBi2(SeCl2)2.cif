@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_SnBi2(SeCl2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.10658427
+_cell_length_b   9.35736424
+_cell_length_c   8.65976079
+_cell_angle_alpha   100.29678631
+_cell_angle_beta   89.02109759
+_cell_angle_gamma   77.80012996
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SnBi2(SeCl2)2
+_chemical_formula_sum   'Sn1 Bi2 Se2 Cl4'
+_cell_volume   319.49260909
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn1  1  0.45606651  0.10686278  0.83359075  1.0
+  Bi  Bi1  1  0.78682980  0.44280425  0.13932827  1.0
+  Bi  Bi2  1  0.12190408  0.77643885  0.50776804  1.0
+  Se  Se1  1  0.62285241  0.76032331  0.71799804  1.0
+  Se  Se2  1  0.29245305  0.44703790  0.92286734  1.0
+  Cl  Cl1  1  0.25786910  0.47722174  0.41428114  1.0
+  Cl  Cl2  1  0.64922466  0.74210720  0.22661438  1.0
+  Cl  Cl3  1  0.94056583  0.11765872  0.07067115  1.0
+  Cl  Cl4  1  0.96223449  0.10354525  0.59988091  1.0

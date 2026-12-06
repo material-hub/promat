@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_SnBiS2Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.11981854
+_cell_length_b   8.26330443
+_cell_length_c   16.64720198
+_cell_angle_alpha   90.00002354
+_cell_angle_beta   89.99999951
+_cell_angle_gamma   89.99999901
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SnBiS2Br
+_chemical_formula_sum   'Sn4 Bi4 S8 Br4'
+_cell_volume   566.72593693
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn1  1  0.25399999  0.15308709  0.61119232  1.0
+  Sn  Sn2  1  0.25399997  0.65307798  0.57440117  1.0
+  Sn  Sn3  1  0.75400002  0.49112197  0.07437828  1.0
+  Sn  Sn4  1  0.75400002  0.99111298  0.11122364  1.0
+  Bi  Bi1  1  0.25400008  0.13782088  0.89486649  1.0
+  Bi  Bi2  1  0.25399996  0.63782590  0.29074437  1.0
+  Bi  Bi3  1  0.75399998  0.50642920  0.79109804  1.0
+  Bi  Bi4  1  0.75400001  0.00642587  0.39449353  1.0
+  S  S1  1  0.25400002  0.46114358  0.90075008  1.0
+  S  S2  1  0.25400002  0.96113775  0.28485017  1.0
+  S  S3  1  0.75399998  0.18301305  0.78464357  1.0
+  S  S4  1  0.75400007  0.68300891  0.40095034  1.0
+  S  S5  1  0.25399991  0.68527648  0.12457798  1.0
+  S  S6  1  0.25399996  0.18528234  0.06101632  1.0
+  S  S7  1  0.75399999  0.95889079  0.56117151  1.0
+  S  S8  1  0.75400003  0.45889321  0.62443522  1.0
+  Br  Br1  1  0.25399999  0.78596618  0.73447093  1.0
+  Br  Br2  1  0.25400001  0.28597491  0.45113528  1.0
+  Br  Br3  1  0.75400005  0.85825060  0.95107758  1.0
+  Br  Br4  1  0.75399996  0.35826042  0.23452316  1.0

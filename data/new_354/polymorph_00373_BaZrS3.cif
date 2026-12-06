@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_BaZrS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.04324409
+_cell_length_b   7.05872679
+_cell_length_c   10.29541556
+_cell_angle_alpha   89.99998430
+_cell_angle_beta   89.99986572
+_cell_angle_gamma   89.99925542
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaZrS3
+_chemical_formula_sum   'Ba4 Zr4 S12'
+_cell_volume   511.85033624
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba1  1  0.00456802  0.64778487  0.28483024  1.0
+  Ba  Ba2  1  0.50515640  0.14666958  0.28488499  1.0
+  Ba  Ba3  1  0.00456952  0.64780410  0.78476949  1.0
+  Ba  Ba4  1  0.50515476  0.14668766  0.78471494  1.0
+  Zr  Zr1  1  0.00510958  0.15012463  0.03479980  1.0
+  Zr  Zr2  1  0.50493606  0.64402252  0.53480000  1.0
+  Zr  Zr3  1  0.00498585  0.14444268  0.53479985  1.0
+  Zr  Zr4  1  0.50475260  0.64968092  0.03479996  1.0
+  S  S1  1  0.30725173  0.34280591  0.53479471  1.0
+  S  S2  1  0.80732186  0.45120200  0.03479435  1.0
+  S  S3  1  0.30627837  0.34807032  0.03480583  1.0
+  S  S4  1  0.80578189  0.44535580  0.53480609  1.0
+  S  S5  1  0.50422821  0.64721869  0.28479635  1.0
+  S  S6  1  0.00432592  0.14674284  0.28479397  1.0
+  S  S7  1  0.50420488  0.64721593  0.78480370  1.0
+  S  S8  1  0.00434899  0.14673858  0.78480597  1.0
+  S  S9  1  0.20361980  0.84846338  0.03480569  1.0
+  S  S10  1  0.70404263  0.94501872  0.53480553  1.0
+  S  S11  1  0.70268623  0.95093532  0.03479449  1.0
+  S  S12  1  0.20267672  0.84301550  0.53479405  1.0

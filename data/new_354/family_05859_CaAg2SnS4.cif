@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CaAg2SnS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.11195563
+_cell_length_b   6.63319408
+_cell_length_c   10.95471447
+_cell_angle_alpha   52.67792723
+_cell_angle_beta   89.99996816
+_cell_angle_gamma   90.00101407
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaAg2SnS4
+_chemical_formula_sum   'Ca2 Ag4 Sn2 S8'
+_cell_volume   410.97083749
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca1  1  0.23278439  0.65106985  0.04282752  1.0
+  Ca  Ca2  1  0.09071591  0.65106884  0.54282495  1.0
+  Ag  Ag1  1  0.41594583  0.00043385  0.26922705  1.0
+  Ag  Ag2  1  0.90753325  0.00038561  0.76924950  1.0
+  Ag  Ag3  1  0.91137873  0.44957512  0.31796763  1.0
+  Ag  Ag4  1  0.41214097  0.44958968  0.81794873  1.0
+  Sn  Sn1  1  0.86962627  0.23012090  0.04213641  1.0
+  Sn  Sn2  1  0.45387950  0.23012612  0.54213708  1.0
+  S  S1  1  0.03975286  0.15943791  0.25911556  1.0
+  S  S2  1  0.28373842  0.15944164  0.75911597  1.0
+  S  S3  1  0.04017049  0.59375255  0.82542579  1.0
+  S  S4  1  0.28333999  0.59376743  0.32542133  1.0
+  S  S5  1  0.55955275  0.38782634  0.04179362  1.0
+  S  S6  1  0.76395092  0.38779701  0.54181493  1.0
+  S  S7  1  0.45786748  0.86781435  0.54348982  1.0
+  S  S8  1  0.86562223  0.86779273  0.04350410  1.0

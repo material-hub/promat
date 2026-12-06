@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrAg3(BiS3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12537520
+_cell_length_b   7.36515798
+_cell_length_c   11.04621549
+_cell_angle_alpha   78.26252633
+_cell_angle_beta   101.15965888
+_cell_angle_gamma   106.44298191
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrAg3(BiS3)2
+_chemical_formula_sum   'Sr1 Ag3 Bi2 S6'
+_cell_volume   311.85012295
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr1  1  0.44242321  0.89202791  0.95921405  1.0
+  Ag  Ag1  1  0.94233218  0.39197564  0.45920804  1.0
+  Ag  Ag2  1  0.57995470  0.70882439  0.41839210  1.0
+  Ag  Ag3  1  0.30552165  0.07560761  0.49991141  1.0
+  Bi  Bi1  1  0.10527286  0.39017475  0.78808856  1.0
+  Bi  Bi2  1  0.77964969  0.39395675  0.13018176  1.0
+  S  S1  1  0.45540599  0.16670874  0.71896064  1.0
+  S  S2  1  0.42937177  0.61738374  0.19947468  1.0
+  S  S3  1  0.13671144  0.67605814  0.55808167  1.0
+  S  S4  1  0.74855246  0.10804131  0.36019839  1.0
+  S  S5  1  0.11297332  0.16700526  0.02261619  1.0
+  S  S6  1  0.77183067  0.61723576  0.89567253  1.0

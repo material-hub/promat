@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_BaSi(AgSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.76000410
+_cell_length_b   6.95486423
+_cell_length_c   9.34176281
+_cell_angle_alpha   90.00000030
+_cell_angle_beta   90.00000017
+_cell_angle_gamma   89.98111702
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaSi(AgSe2)2
+_chemical_formula_sum   'Ba2 Si2 Ag4 Se8'
+_cell_volume   504.17280865
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba1  1  0.20165664  0.68728661  0.64600000  1.0
+  Ba  Ba2  1  0.70112148  0.30518717  0.14599999  1.0
+  Si  Si1  1  0.99884962  0.21219016  0.64600006  1.0
+  Si  Si2  1  0.49801282  0.78019329  0.14599998  1.0
+  Ag  Ag1  1  0.79617766  0.72823343  0.42295692  1.0
+  Ag  Ag2  1  0.29628350  0.26391815  0.36875892  1.0
+  Ag  Ag3  1  0.29628352  0.26391819  0.92324110  1.0
+  Ag  Ag4  1  0.79617765  0.72823341  0.86904308  1.0
+  Se  Se1  1  0.79205345  0.84304476  0.14599999  1.0
+  Se  Se2  1  0.29302933  0.14985281  0.64600000  1.0
+  Se  Se3  1  0.96181180  0.38630143  0.43693094  1.0
+  Se  Se4  1  0.46162077  0.60588674  0.35504512  1.0
+  Se  Se5  1  0.46162079  0.60588678  0.93695490  1.0
+  Se  Se6  1  0.96181180  0.38630139  0.85506901  1.0
+  Se  Se7  1  0.31882398  0.04186026  0.14600000  1.0
+  Se  Se8  1  0.82066519  0.94970542  0.64599999  1.0

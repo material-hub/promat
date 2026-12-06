@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_SrTi(CuS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.02830634
+_cell_length_b   6.61196753
+_cell_length_c   7.91855358
+_cell_angle_alpha   90.00000055
+_cell_angle_beta   90.00000022
+_cell_angle_gamma   89.99992386
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrTi(CuS2)2
+_chemical_formula_sum   'Sr2 Ti2 Cu4 S8'
+_cell_volume   367.98257541
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr1  1  0.65811694  0.94675135  0.93100001  1.0
+  Sr  Sr2  1  0.15811571  0.55262352  0.43099999  1.0
+  Ti  Ti1  1  0.45476447  0.45212864  0.93099999  1.0
+  Ti  Ti2  1  0.95476394  0.04724731  0.43100001  1.0
+  Cu  Cu1  1  0.22893754  0.96469339  0.68902857  1.0
+  Cu  Cu2  1  0.22893755  0.96469338  0.17297144  1.0
+  Cu  Cu3  1  0.72893498  0.53468134  0.67296931  1.0
+  Cu  Cu4  1  0.72893502  0.53468136  0.18903072  1.0
+  S  S1  1  0.28314703  0.15544787  0.93100001  1.0
+  S  S2  1  0.27392935  0.12333691  0.43099999  1.0
+  S  S3  1  0.42108539  0.66477704  0.70359076  1.0
+  S  S4  1  0.42108539  0.66477707  0.15840924  1.0
+  S  S5  1  0.78314783  0.34392545  0.43099999  1.0
+  S  S6  1  0.77392573  0.37603998  0.93099998  1.0
+  S  S7  1  0.92108654  0.83459768  0.20359119  1.0
+  S  S8  1  0.92108657  0.83459769  0.65840881  1.0

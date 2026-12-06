@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CuBiS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.41305863
+_cell_length_b   7.20804863
+_cell_length_c   15.61109261
+_cell_angle_alpha   45.93466818
+_cell_angle_beta   89.99447217
+_cell_angle_gamma   89.99303035
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuBiS2
+_chemical_formula_sum   'Cu4 Bi4 S8'
+_cell_volume   356.81740518
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu1  1  0.40149012  0.63355459  0.94320063  1.0
+  Cu  Cu2  1  0.90157699  0.80736563  0.98134307  1.0
+  Cu  Cu3  1  0.40622666  0.63323371  0.44428304  1.0
+  Cu  Cu4  1  0.90617294  0.80783895  0.48018078  1.0
+  Bi  Bi1  1  0.66085989  0.36475414  0.79301774  1.0
+  Bi  Bi2  1  0.16071414  0.07624771  0.13143818  1.0
+  Bi  Bi3  1  0.65783868  0.36428217  0.29430356  1.0
+  Bi  Bi4  1  0.15788724  0.07664596  0.63024933  1.0
+  S  S1  1  0.71824205  0.40174704  0.09585834  1.0
+  S  S2  1  0.70105190  0.91245345  0.57700529  1.0
+  S  S3  1  0.20094550  0.52854075  0.34749390  1.0
+  S  S4  1  0.72182939  0.40202564  0.59649546  1.0
+  S  S5  1  0.21823836  0.03926576  0.82865234  1.0
+  S  S6  1  0.20054936  0.53348680  0.84428184  1.0
+  S  S7  1  0.70053595  0.90749514  0.08022715  1.0
+  S  S8  1  0.22184087  0.03906269  0.32796937  1.0

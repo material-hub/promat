@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Sb2Se3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.95644433
+_cell_length_b   6.95805821
+_cell_length_c   5.93688261
+_cell_angle_alpha   74.29322627
+_cell_angle_beta   74.28525661
+_cell_angle_gamma   36.22952997
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sb2Se3
+_chemical_formula_sum   'Sb2 Se3'
+_cell_volume   162.80016984
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb1  1  0.82243680  0.08576468  0.38864573  1.0
+  Sb  Sb2  1  0.13830345  0.40209204  0.09567504  1.0
+  Se  Se1  1  0.87856657  0.97441289  0.96136184  1.0
+  Se  Se2  1  0.24970894  0.34564323  0.52317165  1.0
+  Se  Se3  1  0.56798425  0.65608718  0.24214574  1.0

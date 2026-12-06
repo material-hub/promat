@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_MgSi(AgS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.40588043
+_cell_length_b   6.37799195
+_cell_length_c   8.19671215
+_cell_angle_alpha   88.65197284
+_cell_angle_beta   89.47559097
+_cell_angle_gamma   89.89971287
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgSi(AgS2)2
+_chemical_formula_sum   'Mg2 Si2 Ag4 S8'
+_cell_volume   334.78312908
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg1  1  0.33450826  0.54999469  0.93925421  1.0
+  Mg  Mg2  1  0.83395200  0.05744639  0.68365634  1.0
+  Si  Si1  1  0.83492393  0.55985384  0.57905677  1.0
+  Si  Si2  1  0.33597821  0.04742409  0.04253456  1.0
+  Ag  Ag1  1  0.87307017  0.81799959  0.14780797  1.0
+  Ag  Ag2  1  0.37327279  0.78992156  0.47612353  1.0
+  Ag  Ag3  1  0.29508686  0.32035175  0.47443247  1.0
+  Ag  Ag4  1  0.79509621  0.29036827  0.14596340  1.0
+  S  S1  1  0.98388986  0.81594856  0.44919247  1.0
+  S  S2  1  0.48351781  0.79178984  0.17214625  1.0
+  S  S3  1  0.10588694  0.87880274  0.90563567  1.0
+  S  S4  1  0.60298186  0.72949433  0.71665093  1.0
+  S  S5  1  0.06465625  0.38264977  0.71646014  1.0
+  S  S6  1  0.56795643  0.22598861  0.90606839  1.0
+  S  S7  1  0.18601609  0.29511863  0.17352919  1.0
+  S  S8  1  0.68720636  0.31184732  0.44948779  1.0

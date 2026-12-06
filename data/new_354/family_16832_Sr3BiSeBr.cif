@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Sr3BiSeBr
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.06196747
+_cell_length_b   8.12672722
+_cell_length_c   10.49813305
+_cell_angle_alpha   49.06705837
+_cell_angle_beta   59.25864060
+_cell_angle_gamma   59.38170333
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3BiSeBr
+_chemical_formula_sum   'Sr6 Bi2 Se2 Br2'
+_cell_volume   430.19560212
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr1  1  0.23475423  0.49887095  0.03486300  1.0
+  Sr  Sr2  1  0.56591241  0.88195967  0.04209479  1.0
+  Sr  Sr3  1  0.71310198  0.51739753  0.53925969  1.0
+  Sr  Sr4  1  0.39917246  0.19224653  0.53772591  1.0
+  Sr  Sr5  1  0.89948630  0.18719509  0.04202856  1.0
+  Sr  Sr6  1  0.09126467  0.86070409  0.53937564  1.0
+  Bi  Bi1  1  0.98952641  0.02548181  0.79287409  1.0
+  Bi  Bi2  1  0.81223548  0.35350526  0.28759755  1.0
+  Se  Se1  1  0.48676858  0.02528885  0.29064000  1.0
+  Se  Se2  1  0.31307469  0.35458885  0.78883579  1.0
+  Br  Br1  1  0.14833585  0.69775788  0.29459776  1.0
+  Br  Br2  1  0.64936702  0.68200349  0.78810725  1.0

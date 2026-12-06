@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_SrZrS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.47423381
+_cell_length_b   7.27882433
+_cell_length_c   7.04067996
+_cell_angle_alpha   110.21360479
+_cell_angle_beta   126.71392062
+_cell_angle_gamma   97.46419611
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrZrS3
+_chemical_formula_sum   'Sr2 Zr2 S6'
+_cell_volume   257.71522508
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr1  1  0.84250708  0.03912685  0.88683606  1.0
+  Sr  Sr2  1  0.69168971  0.33712706  0.41173467  1.0
+  Zr  Zr1  1  0.42993562  0.50949503  0.81452606  1.0
+  Zr  Zr2  1  0.10418944  0.86694308  0.48436768  1.0
+  S  S1  1  0.84358314  0.65727879  0.94998022  1.0
+  S  S2  1  0.15243001  0.23898184  0.79871490  1.0
+  S  S3  1  0.69062731  0.71878169  0.34847506  1.0
+  S  S4  1  0.38178087  0.13709376  0.49978480  1.0
+  S  S5  1  0.47352929  0.91146958  0.93130899  1.0
+  S  S6  1  0.06072755  0.46470240  0.36727164  1.0

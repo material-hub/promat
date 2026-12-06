@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaZrSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.06152516
+_cell_length_b   7.06140416
+_cell_length_c   10.32627818
+_cell_angle_alpha   90.00001864
+_cell_angle_beta   89.99998930
+_cell_angle_gamma   146.68879985
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaZrSe3
+_chemical_formula_sum   'Ba2 Zr2 Se6'
+_cell_volume   282.78281218
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba1  1  0.25121629  0.58662828  0.72280954  1.0
+  Ba  Ba2  1  0.73548175  0.10224694  0.22280952  1.0
+  Zr  Zr1  1  0.99358889  0.84467429  0.47279679  1.0
+  Zr  Zr2  1  0.99357368  0.84468680  0.97279854  1.0
+  Se  Se1  1  0.94005979  0.89777106  0.72279256  1.0
+  Se  Se2  1  0.04667922  0.79104328  0.22279241  1.0
+  Se  Se3  1  0.62510636  0.21271558  0.52019849  1.0
+  Se  Se4  1  0.36161692  0.47623680  0.42546158  1.0
+  Se  Se5  1  0.62508331  0.21273817  0.92540148  1.0
+  Se  Se6  1  0.36159379  0.47625879  0.02013908  1.0

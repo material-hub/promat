@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_BiSI
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.97621255
+_cell_length_b   9.86529134
+_cell_length_c   9.75930152
+_cell_angle_alpha   155.21252349
+_cell_angle_beta   131.33003845
+_cell_angle_gamma   56.31944372
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BiSI
+_chemical_formula_sum   'Bi2 S2 I2'
+_cell_volume   239.28429487
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi  Bi1  1  0.88149248  0.52501925  0.00437363  1.0
+  Bi  Bi2  1  0.30702343  0.01776179  0.93684923  1.0
+  S  S1  1  0.17191510  0.10601524  0.68713218  1.0
+  S  S2  1  0.01702527  0.43288302  0.25078857  1.0
+  I  I1  1  0.70923971  0.62478918  0.67894605  1.0
+  I  I2  1  0.48130395  0.90153150  0.24791029  1.0

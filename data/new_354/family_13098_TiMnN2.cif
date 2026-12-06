@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_TiMnN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.99643387
+_cell_length_b   5.99318572
+_cell_length_c   4.18663076
+_cell_angle_alpha   89.99940185
+_cell_angle_beta   90.00000020
+_cell_angle_gamma   90.00000092
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiMnN2
+_chemical_formula_sum   'Ti2 Mn2 N4'
+_cell_volume   75.18428856
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti1  1  0.43600000  0.10143807  0.51914359  1.0
+  Ti  Ti2  1  0.43599997  0.60141963  0.51235561  1.0
+  Mn  Mn1  1  0.93600001  0.85137447  0.01595539  1.0
+  Mn  Mn2  1  0.93600000  0.35137701  0.01554499  1.0
+  N  N1  1  0.93600005  0.85132244  0.51605315  1.0
+  N  N2  1  0.93600001  0.35132373  0.51544737  1.0
+  N  N3  1  0.43600001  0.10137118  0.01774749  1.0
+  N  N4  1  0.43599999  0.60137338  0.01375248  1.0

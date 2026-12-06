@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CaTiN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.27295451
+_cell_length_b   5.60619910
+_cell_length_c   6.24476693
+_cell_angle_alpha   90.00000128
+_cell_angle_beta   89.99999835
+_cell_angle_gamma   105.65821866
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaTiN2
+_chemical_formula_sum   'Ca4 Ti4 N8'
+_cell_volume   211.46233968
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca1  1  0.26855000  0.78673324  0.88562180  1.0
+  Ca  Ca2  1  0.97020092  0.64951786  0.38562328  1.0
+  Ca  Ca3  1  0.97020093  0.14951787  0.67637671  1.0
+  Ca  Ca4  1  0.26854998  0.28673323  0.17637822  1.0
+  Ti  Ti1  1  0.74988517  0.14080392  0.11159302  1.0
+  Ti  Ti2  1  0.48886314  0.29544616  0.61159283  1.0
+  Ti  Ti3  1  0.48886312  0.79544616  0.45040719  1.0
+  Ti  Ti4  1  0.74988518  0.64080393  0.95040697  1.0
+  N  N1  1  0.96839193  0.95190566  0.02708166  1.0
+  N  N2  1  0.27035805  0.48434455  0.52708547  1.0
+  N  N3  1  0.27035808  0.98434453  0.53491455  1.0
+  N  N4  1  0.96839195  0.45190569  0.03491831  1.0
+  N  N5  1  0.53658786  0.73670889  0.14831248  1.0
+  N  N6  1  0.70216293  0.69953979  0.64831295  1.0
+  N  N7  1  0.70216295  0.19953983  0.41368705  1.0
+  N  N8  1  0.53658784  0.23670890  0.91368754  1.0

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_SrSi(AgSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.78445945
+_cell_length_b   6.90635535
+_cell_length_c   8.97312807
+_cell_angle_alpha   90.00008902
+_cell_angle_beta   90.03950251
+_cell_angle_gamma   89.99968931
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrSi(AgSe2)2
+_chemical_formula_sum   'Sr2 Si2 Ag4 Se8'
+_cell_volume   482.41537911
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr1  1  0.63481459  0.92827581  0.92433606  1.0
+  Sr  Sr2  1  0.13481386  0.57084440  0.42433607  1.0
+  Si  Si1  1  0.45136753  0.45180492  0.92433410  1.0
+  Si  Si2  1  0.95137093  0.04731924  0.42433354  1.0
+  Ag  Ag1  1  0.26645124  0.96896923  0.69514133  1.0
+  Ag  Ag2  1  0.26682737  0.96960709  0.15384943  1.0
+  Ag  Ag3  1  0.76682296  0.52952129  0.65385016  1.0
+  Ag  Ag4  1  0.76645341  0.53015840  0.19513534  1.0
+  Se  Se1  1  0.23948398  0.13354305  0.42449768  1.0
+  Se  Se2  1  0.26591983  0.19753596  0.92432424  1.0
+  Se  Se3  1  0.42248832  0.63082324  0.14276128  1.0
+  Se  Se4  1  0.42264281  0.63059531  0.70576287  1.0
+  Se  Se5  1  0.73948074  0.36557645  0.92449519  1.0
+  Se  Se6  1  0.76592735  0.30159529  0.42432127  1.0
+  Se  Se7  1  0.92264688  0.86852899  0.20576150  1.0
+  Se  Se8  1  0.92248820  0.86830133  0.64275992  1.0

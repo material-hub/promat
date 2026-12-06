@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_SrAg2GeS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.23444319
+_cell_length_b   7.54574638
+_cell_length_c   9.65879137
+_cell_angle_alpha   90.00427911
+_cell_angle_beta   91.17585391
+_cell_angle_gamma   89.98989973
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrAg2GeS4
+_chemical_formula_sum   'Sr2 Ag4 Ge2 S8'
+_cell_volume   454.28792246
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr1  1  0.75752253  0.03890353  0.15718655  1.0
+  Sr  Sr2  1  0.25764542  0.36448413  0.65711279  1.0
+  Ag  Ag1  1  0.69889955  0.89726408  0.66234965  1.0
+  Ag  Ag2  1  0.66293754  0.60183219  0.30616403  1.0
+  Ag  Ag3  1  0.16270649  0.80156184  0.80615244  1.0
+  Ag  Ag4  1  0.19876423  0.50603924  0.16232922  1.0
+  Ge  Ge1  1  0.68635329  0.53376725  0.91106109  1.0
+  Ge  Ge2  1  0.18644342  0.86961307  0.41109291  1.0
+  S  S1  1  0.79016561  0.82191877  0.90519191  1.0
+  S  S2  1  0.80568258  0.41962206  0.11555487  1.0
+  S  S3  1  0.30572593  0.98368022  0.61562320  1.0
+  S  S4  1  0.29034334  0.58145685  0.40511876  1.0
+  S  S5  1  0.32631724  0.53334441  0.92330332  1.0
+  S  S6  1  0.26803124  0.02397353  0.22626185  1.0
+  S  S7  1  0.76806181  0.37951957  0.72616725  1.0
+  S  S8  1  0.82639976  0.87001929  0.42333017  1.0

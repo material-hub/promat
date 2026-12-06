@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CaZr2S5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.58143234
+_cell_length_b   6.58146890
+_cell_length_c   15.51795136
+_cell_angle_alpha   90.00001811
+_cell_angle_beta   89.99998267
+_cell_angle_gamma   147.12425857
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaZr2S5
+_chemical_formula_sum   'Ca2 Zr4 S10'
+_cell_volume   364.86534108
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca1  1  0.23685489  0.60170869  0.72336736  1.0
+  Ca  Ca2  1  0.14964115  0.68892233  0.22336802  1.0
+  Zr  Zr1  1  0.98833919  0.85022977  0.57321797  1.0
+  Zr  Zr2  1  0.39814737  0.44041210  0.37355045  1.0
+  Zr  Zr3  1  0.39816332  0.44039622  0.07320353  1.0
+  Zr  Zr4  1  0.98835552  0.85021352  0.87353550  1.0
+  S  S1  1  0.90033744  0.93823303  0.72337870  1.0
+  S  S2  1  0.48616548  0.35239395  0.22337822  1.0
+  S  S3  1  0.61817460  0.22039732  0.61142959  1.0
+  S  S4  1  0.76830973  0.07024052  0.33531575  1.0
+  S  S5  1  0.76832372  0.07022641  0.11143047  1.0
+  S  S6  1  0.61818835  0.22038348  0.83531616  1.0
+  S  S7  1  0.03495190  0.80361385  0.03523656  1.0
+  S  S8  1  0.35156747  0.48698767  0.91152473  1.0
+  S  S9  1  0.35154771  0.48700744  0.53522944  1.0
+  S  S10  1  0.03493219  0.80363367  0.41151760  1.0

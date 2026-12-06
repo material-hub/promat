@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_TiMn(AgSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.28401507
+_cell_length_b   6.25823189
+_cell_length_c   10.82968046
+_cell_angle_alpha   89.72392549
+_cell_angle_beta   90.51320791
+_cell_angle_gamma   90.14062742
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiMn(AgSe2)2
+_chemical_formula_sum   'Ti2 Mn2 Ag4 Se8'
+_cell_volume   425.87366550
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti1  1  0.77199543  0.97783247  0.08655326  1.0
+  Ti  Ti2  1  0.27009346  0.46191671  0.59759425  1.0
+  Mn  Mn1  1  0.75508373  0.47152453  0.09107461  1.0
+  Mn  Mn2  1  0.25215341  0.96795084  0.59457067  1.0
+  Ag  Ag1  1  0.62881828  0.79945371  0.71057442  1.0
+  Ag  Ag2  1  0.12599502  0.64048676  0.97358627  1.0
+  Ag  Ag3  1  0.27689154  0.02477874  0.09168319  1.0
+  Ag  Ag4  1  0.77320901  0.41010370  0.59050796  1.0
+  Se  Se1  1  0.54883484  0.73821146  0.95698460  1.0
+  Se  Se2  1  0.04881097  0.69865867  0.72660055  1.0
+  Se  Se3  1  0.57497211  0.20255002  0.22481217  1.0
+  Se  Se4  1  0.07089340  0.23534912  0.45873727  1.0
+  Se  Se5  1  0.48728695  0.70669917  0.47693646  1.0
+  Se  Se6  1  0.99274557  0.73550684  0.20794418  1.0
+  Se  Se7  1  0.47509450  0.22104847  0.72831358  1.0
+  Se  Se8  1  0.97412178  0.21992876  0.95652651  1.0

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SbSeCl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.06008624
+_cell_length_b   7.12722394
+_cell_length_c   7.38791569
+_cell_angle_alpha   100.82406923
+_cell_angle_beta   88.39974842
+_cell_angle_gamma   89.16067007
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SbSeCl
+_chemical_formula_sum   'Sb2 Se2 Cl2'
+_cell_volume   209.85662661
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb1  1  0.55753098  0.46667668  0.02541881  1.0
+  Sb  Sb2  1  0.05213623  0.93765238  0.04958233  1.0
+  Se  Se1  1  0.04350458  0.66666667  0.25145114  1.0
+  Se  Se2  1  0.56619335  0.73767428  0.82355311  1.0
+  Cl  Cl1  1  0.53173193  0.12113497  0.28273118  1.0
+  Cl  Cl2  1  0.07790293  0.28320558  0.79226341  1.0

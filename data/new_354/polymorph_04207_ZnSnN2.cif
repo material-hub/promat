@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_ZnSnN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.40996507
+_cell_length_b   5.54327960
+_cell_length_c   5.88244580
+_cell_angle_alpha   90.00009727
+_cell_angle_beta   89.99974633
+_cell_angle_gamma   89.99999976
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnSnN2
+_chemical_formula_sum   'Zn2 Sn2 N4'
+_cell_volume   111.19228371
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn1  1  0.53450082  0.46537830  0.68085184  1.0
+  Zn  Zn2  1  0.53449919  0.96537164  0.01489972  1.0
+  Sn  Sn1  1  0.03450928  0.46683710  0.17712209  1.0
+  Sn  Sn2  1  0.03449074  0.96684463  0.51862643  1.0
+  N  N1  1  0.53449098  0.33979978  0.01004781  1.0
+  N  N2  1  0.53450899  0.83980351  0.68570040  1.0
+  N  N3  1  0.03450023  0.84498251  0.18099529  1.0
+  N  N4  1  0.03449976  0.34498254  0.51475636  1.0

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_AgSbSeCl2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.49319478
+_cell_length_b   6.70589081
+_cell_length_c   11.87793743
+_cell_angle_alpha   89.99999987
+_cell_angle_beta   102.53153193
+_cell_angle_gamma   90.00000022
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AgSbSeCl2
+_chemical_formula_sum   'Ag4 Sb4 Se4 Cl8'
+_cell_volume   582.63019796
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag1  1  0.04262740  0.71545844  0.86902725  1.0
+  Ag  Ag2  1  0.13074453  0.21548296  0.55575896  1.0
+  Ag  Ag3  1  0.13074452  0.39251707  0.05575898  1.0
+  Ag  Ag4  1  0.04262740  0.89254156  0.36902727  1.0
+  Sb  Sb1  1  0.53443930  0.31962878  0.86915989  1.0
+  Sb  Sb2  1  0.63896427  0.81971019  0.55565884  1.0
+  Sb  Sb3  1  0.63896445  0.78828986  0.05565896  1.0
+  Sb  Sb4  1  0.53443935  0.28837112  0.36916010  1.0
+  Se  Se1  1  0.48283377  0.42977522  0.07479169  1.0
+  Se  Se2  1  0.69054913  0.92986009  0.35001822  1.0
+  Se  Se3  1  0.69054916  0.67813991  0.85001818  1.0
+  Se  Se4  1  0.48283377  0.17822483  0.57479155  1.0
+  Cl  Cl1  1  0.21384809  0.45471588  0.76495199  1.0
+  Cl  Cl2  1  0.95957387  0.95472873  0.65986482  1.0
+  Cl  Cl3  1  0.95957379  0.65327126  0.15986479  1.0
+  Cl  Cl4  1  0.21384810  0.15328414  0.26495196  1.0
+  Cl  Cl5  1  0.31506176  0.65403149  0.44985279  1.0
+  Cl  Cl6  1  0.85835782  0.15397583  0.97491550  1.0
+  Cl  Cl7  1  0.85835784  0.45402414  0.47491554  1.0
+  Cl  Cl8  1  0.31506170  0.95396851  0.94985277  1.0

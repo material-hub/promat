@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_BaCuSbS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.31950588
+_cell_length_b   6.48071931
+_cell_length_c   18.14565235
+_cell_angle_alpha   70.90994519
+_cell_angle_beta   90.24974172
+_cell_angle_gamma   89.98238372
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaCuSbS3
+_chemical_formula_sum   'Ba4 Cu4 Sb4 S12'
+_cell_volume   702.27707281
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba1  1  0.68828200  0.46828209  0.30266471  1.0
+  Ba  Ba2  1  0.69476834  0.96406448  0.80248529  1.0
+  Ba  Ba3  1  0.19074538  0.73549769  0.53147263  1.0
+  Ba  Ba4  1  0.19969319  0.23177176  0.03117702  1.0
+  Cu  Cu1  1  0.71130641  0.39653656  0.91211196  1.0
+  Cu  Cu2  1  0.20376109  0.30403998  0.42184821  1.0
+  Cu  Cu3  1  0.21122598  0.80049325  0.92188399  1.0
+  Cu  Cu4  1  0.70353392  0.89991518  0.41210208  1.0
+  Sb  Sb1  1  0.20941904  0.96641539  0.26038345  1.0
+  Sb  Sb2  1  0.21674362  0.46233490  0.76047124  1.0
+  Sb  Sb3  1  0.71342909  0.23801167  0.57351208  1.0
+  Sb  Sb4  1  0.72201490  0.73376916  0.07368957  1.0
+  S  S1  1  0.17982803  0.56823891  0.30164989  1.0
+  S  S2  1  0.69130731  0.13193739  0.03229976  1.0
+  S  S3  1  0.68237879  0.63616555  0.53237072  1.0
+  S  S4  1  0.18632354  0.06424148  0.80166572  1.0
+  S  S5  1  0.04572170  0.04490514  0.37219897  1.0
+  S  S6  1  0.55472565  0.65529996  0.96192902  1.0
+  S  S7  1  0.54693075  0.15908875  0.46206163  1.0
+  S  S8  1  0.05331412  0.54140209  0.87194118  1.0
+  S  S9  1  0.59586028  0.48221709  0.78572882  1.0
+  S  S10  1  0.09186243  0.21750751  0.54829566  1.0
+  S  S11  1  0.10031715  0.71288202  0.04837116  1.0
+  S  S12  1  0.58850736  0.98698192  0.28568530  1.0

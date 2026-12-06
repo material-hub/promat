@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Li2CuBiS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.21406949
+_cell_length_b   7.25390966
+_cell_length_c   7.60101336
+_cell_angle_alpha   60.11131839
+_cell_angle_beta   61.06020602
+_cell_angle_gamma   57.19917037
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2CuBiS3
+_chemical_formula_sum   'Li4 Cu2 Bi2 S6'
+_cell_volume   277.10112149
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li1  1  0.01995467  0.62629225  0.65806467  1.0
+  Li  Li2  1  0.62906206  0.28990571  0.25412643  1.0
+  Li  Li3  1  0.52393879  0.63637955  0.89401678  1.0
+  Li  Li4  1  0.13304467  0.29999425  0.49007757  1.0
+  Cu  Cu1  1  0.44503354  0.65803809  0.44554435  1.0
+  Cu  Cu2  1  0.70796489  0.26824619  0.70259916  1.0
+  Bi  Bi1  1  0.90326819  0.80510463  0.06646541  1.0
+  Bi  Bi2  1  0.24973264  0.12118146  0.08167401  1.0
+  S  S1  1  0.90131102  0.28731840  0.86496303  1.0
+  S  S2  1  0.48011967  0.99761686  0.34924416  1.0
+  S  S3  1  0.85149312  0.39116945  0.33308765  1.0
+  S  S4  1  0.30150556  0.53511781  0.81505642  1.0
+  S  S5  1  0.67288411  0.92867070  0.79890036  1.0
+  S  S6  1  0.25168702  0.63896472  0.28318000  1.0

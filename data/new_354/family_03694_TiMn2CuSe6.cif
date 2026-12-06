@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_TiMn2CuSe6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.43352093
+_cell_length_b   6.44498550
+_cell_length_c   10.95209940
+_cell_angle_alpha   90.15229627
+_cell_angle_beta   95.50944239
+_cell_angle_gamma   89.69055598
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiMn2CuSe6
+_chemical_formula_sum   'Ti2 Mn4 Cu2 Se12'
+_cell_volume   452.01181065
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti1  1  0.24376587  0.77828656  0.56486166  1.0
+  Ti  Ti2  1  0.75610817  0.61656454  0.06361047  1.0
+  Mn  Mn1  1  0.12239805  0.30149005  0.62954039  1.0
+  Mn  Mn2  1  0.63296322  0.09663539  0.12557026  1.0
+  Mn  Mn3  1  0.08918249  0.99496665  0.97647517  1.0
+  Mn  Mn4  1  0.57756859  0.39791683  0.48571475  1.0
+  Cu  Cu1  1  0.65907475  0.02320387  0.78317961  1.0
+  Cu  Cu2  1  0.16454326  0.36436883  0.27981328  1.0
+  Se  Se1  1  0.43815970  0.51230440  0.68693139  1.0
+  Se  Se2  1  0.95239840  0.88709743  0.17940092  1.0
+  Se  Se3  1  0.79056325  0.12028992  0.59277425  1.0
+  Se  Se4  1  0.29752945  0.27370215  0.08822777  1.0
+  Se  Se5  1  0.42563156  0.78407408  0.05654803  1.0
+  Se  Se6  1  0.91489559  0.61000025  0.55094051  1.0
+  Se  Se7  1  0.78574992  0.25433275  0.95085440  1.0
+  Se  Se8  1  0.27876783  0.14021757  0.45432681  1.0
+  Se  Se9  1  0.37399173  0.66450312  0.36756129  1.0
+  Se  Se10  1  0.88002790  0.72550868  0.86375189  1.0
+  Se  Se11  1  0.78404295  0.37355887  0.26074991  1.0
+  Se  Se12  1  0.27863731  0.02397796  0.76516722  1.0

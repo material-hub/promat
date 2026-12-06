@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li3Ag(BiSe2)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26375630
+_cell_length_b   8.13413173
+_cell_length_c   7.06480604
+_cell_angle_alpha   90.08934562
+_cell_angle_beta   92.21410910
+_cell_angle_gamma   92.04865796
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Ag(BiSe2)4
+_chemical_formula_sum   'Li3 Ag1 Bi4 Se8'
+_cell_volume   416.83943498
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li1  1  0.97567513  0.55465329  0.61568195  1.0
+  Li  Li2  1  0.43241482  0.86337453  0.65198907  1.0
+  Li  Li3  1  0.00835659  0.07430144  0.13696466  1.0
+  Ag  Ag1  1  0.44242747  0.36636182  0.12352717  1.0
+  Bi  Bi1  1  0.96517767  0.59464920  0.12322120  1.0
+  Bi  Bi2  1  0.46660277  0.83711960  0.14045253  1.0
+  Bi  Bi3  1  0.96063391  0.08815194  0.63760674  1.0
+  Bi  Bi4  1  0.46446990  0.33871896  0.63371952  1.0
+  Se  Se1  1  0.11915555  0.32504394  0.39007668  1.0
+  Se  Se2  1  0.63694056  0.57635933  0.36259715  1.0
+  Se  Se3  1  0.28455029  0.61096331  0.86901375  1.0
+  Se  Se4  1  0.80721938  0.33333333  0.86395259  1.0
+  Se  Se5  1  0.30455325  0.10511945  0.90290555  1.0
+  Se  Se6  1  0.79186790  0.84334557  0.91340885  1.0
+  Se  Se7  1  0.13311503  0.83225623  0.38262192  1.0
+  Se  Se8  1  0.61483975  0.07524752  0.43026064  1.0
