@@ -33,9 +33,18 @@ polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
 
 Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals.
 
-The Cmcm SrZrS₃ answer (`polymorph_02726` in `data/generated_answers.jsonl.gz`). The animation runs through the five parts in turn; click a tab to open that part on its own.
+The Cmcm SrZrS₃ answer (`polymorph_02726` in `data/generated_answers.jsonl.gz`) in six panels; panel f counts all answers. The animation fills the panels in order; click a tab to open one panel on its own.
 
-<p align="center"><a href="docs/parts/1_prompt.png"><img src="docs/tabs/tab1.png" width="19.8%" alt="1 Prompt"></a><a href="docs/parts/2_answer.gif"><img src="docs/tabs/tab2.png" width="19.8%" alt="2 Crystal as text"></a><a href="docs/parts/3_relaxation.gif"><img src="docs/tabs/tab3.png" width="19.8%" alt="3 Relaxation"></a><a href="docs/parts/4_results.gif"><img src="docs/tabs/tab4.png" width="19.8%" alt="4 Results"></a><a href="docs/parts/5_counts.png"><img src="docs/tabs/tab5.png" width="19.8%" alt="5 Counts"></a><br><img src="docs/animation.gif" width="99%" alt="The model writes the Cmcm SrZrS3 crystal as text, EquFlashV2 relaxes it, and the DFT results and screening counts follow"></p>
+<p align="center">
+<a href="docs/parts/a_prompt.gif"><b>a Prompt</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/b_answer.gif"><b>b Answer as text</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/c_crystal.gif"><b>c Crystal</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/d_relaxation.gif"><b>d Relaxation</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/e_results.gif"><b>e Results</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/f_counts.gif"><b>f Counts</b></a>
+</p>
+
+<p align="center"><img src="docs/animation.gif" width="900" alt="The prompt, the answer written as text, the crystal read from it, its EquFlashV2 relaxation, its DFT results and the counts over all answers"></p>
 
 ## Repository layout
 
@@ -52,7 +61,7 @@ promat/
 |-- tests/                          unit tests of the code and the released data
 |-- scripts/                        sft_lora.py, dpo_lora.py, generate_vllm.py, merge_lora.py
 |-- notebooks/                      eight notebooks, committed with outputs
-|-- docs/                           animation.gif, tabs/ and parts/
+|-- docs/                           animation.gif and parts/ (one GIF per panel)
 `-- data/
     |-- generated_answers.jsonl.gz  all 21,568 answers
     |-- new_354/  new_354.csv       the 354 new structures
