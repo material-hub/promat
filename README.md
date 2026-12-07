@@ -33,9 +33,37 @@ polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
 
 Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals.
 
-![PROMAT writing, relaxing and checking the Cmcm SrZrS3 answer](docs/generation.gif)
+The paper's Cmcm SrZrS₃ answer (`polymorph_02726` in `data/generated_answers.jsonl.gz`) in five parts; click a part to open it.
 
-The answer for Cmcm SrZrS₃ (`polymorph_02726` in `data/generated_answers.jsonl.gz`), written token by token, relaxed with EquFlashV2 (FIRE with a cell filter, 47 steps) and followed by the checks of the paper.
+<details open>
+<summary><b>1. Prompt and model</b></summary>
+<br>
+<img src="docs/1_prompt.png" width="840" alt="Prompt and model">
+</details>
+
+<details>
+<summary><b>2. The model writes the crystal as text</b></summary>
+<br>
+<img src="docs/2_answer.gif" width="840" alt="Answer written token by token, with the decoded crystal">
+</details>
+
+<details>
+<summary><b>3. EquFlashV2 relaxation</b></summary>
+<br>
+<img src="docs/3_relaxation.gif" width="840" alt="EquFlashV2 relaxation in 47 FIRE steps">
+</details>
+
+<details>
+<summary><b>4. Stability, novelty and DFT results</b></summary>
+<br>
+<img src="docs/4_results.gif" width="840" alt="Stability, novelty and DFT results of this crystal">
+</details>
+
+<details>
+<summary><b>5. Screening counts across the paper</b></summary>
+<br>
+<img src="docs/5_counts.png" width="840" alt="Screening counts across the paper">
+</details>
 
 ## Repository layout
 
@@ -49,10 +77,10 @@ promat/
 |-- requirements-mlip.txt           EquFlashV2 notebooks
 |-- .github/workflows/tests.yml     runs the tests on every push
 |-- promat/                         formatb.py (crystal <-> text), data.py (training rows)
-|-- tests/                          unit tests and checks of the released data
+|-- tests/                          unit tests of the code and the released data
 |-- scripts/                        sft_lora.py, dpo_lora.py, generate_vllm.py, merge_lora.py
 |-- notebooks/                      eight notebooks, committed with outputs
-|-- docs/                           generation.gif
+|-- docs/                           the five parts of the animation
 `-- data/
     |-- generated_answers.jsonl.gz  all 21,568 answers
     |-- new_354/  new_354.csv       the 354 new structures
@@ -73,7 +101,7 @@ pip install -e ".[test]"    # the promat package, pymatgen and pytest
 pytest                      # a few seconds on a CPU
 ```
 
-The tests check the crystal text format (`promat/formatb.py`), the training rows (`promat/data.py`) and the released data: the counts 21,568, 21,539, 14,928, 1,805 and 354 of the paper, the 354 structure files, the six absorbers and the three dynamically stable compounds. GitHub Actions runs them with Python 3.11, 3.12 and 3.13 on every push.
+The tests cover the crystal text format (`promat/formatb.py`), the training rows (`promat/data.py`) and the released data: the counts 21,568, 21,539, 14,928, 1,805 and 354 of the paper, the 354 structure files, the six absorbers and the three dynamically stable compounds. GitHub Actions runs them with Python 3.11, 3.12 and 3.13 on every push.
 
 </details>
 
@@ -88,7 +116,7 @@ The first six form a chain: run them from `notebooks/` in this order, each one r
 | `finetune_lora` | LoRA fine-tuning of Gemma 4 12B (r = 16, α = 32, learning rate 2e-4) |
 | `generate_crystals` | Polymorph prompts, sampling (T = 1.0, p = 0.9, eight answers) and decoding |
 | `equflash_hull` | EquFlashV2 relaxation and energy above hull |
-| `candidates_23` | Structure matching, the 23 PBEsol candidates, the screening rule and the HSE06 gaps |
+| `candidates_23` | Structure matching, the 23 PBEsol candidates, the screening criteria and the HSE06 gaps |
 | `phonons_elastic_md` | PBEsol phonons, EquFlashV2 elastic tensor, defect formation energies and molecular dynamics |
 | `structure_matching` | The six screened candidates against the Materials Project, Alex-MP-20, LeMat-Bulk, Alexandria, OQMD and NOMAD |
 | `screening_funnel` | All 21,568 answers of the paper: decoding, the counts of the screening flow and the 354 new structures |
@@ -102,7 +130,7 @@ The first six form a chain: run them from `notebooks/` in this order, each one r
 
 - `data/generated_answers.jsonl.gz`: all 21,568 answers of the two prompt sets, one JSON row each, with the prompt and its seed, the answer text, validity, the EquFlashV2 energy above hull and relaxed cell, and a flag for the 354 new structures.
 - `data/new_354/` and `data/new_354.csv`: the 354 generated structures absent from the five databases, as EquFlashV2-relaxed cells, with formula, prompt set, class (new polymorph or new prototype), space group at 0.1 Å, EquFlashV2 E_hull and the id of the PBEsol candidate where one exists.
-- `data/candidates_23/` and `data/candidates_23.csv`: PBEsol structures of the 23 candidates (Quantum ESPRESSO 7.4.1, PseudoDojo norm-conserving pseudopotentials) with PBEsol E_hull and gap, and the HSE06 gaps of the six that pass the screening rule.
+- `data/candidates_23/` and `data/candidates_23.csv`: PBEsol structures of the 23 candidates (Quantum ESPRESSO 7.4.1, PseudoDojo norm-conserving pseudopotentials) with PBEsol E_hull and gap, and the HSE06 gaps of the six that meet the screening criteria.
 - `data/phonons_pbesol_6.csv`, `elastic_3.csv`, `native_defects_3.csv`, `defects_dft_vs_equflash.csv` and `md_3.csv`: the phonon, elastic, defect and molecular-dynamics results behind the figures.
 - `data/structure_matching/references_6.json`: the reference crystals of the `structure_matching` notebook.
 
