@@ -33,37 +33,9 @@ polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
 
 Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals.
 
-The paper's Cmcm SrZrS₃ answer (`polymorph_02726` in `data/generated_answers.jsonl.gz`) in five parts; click a part to open it.
+The paper's Cmcm SrZrS₃ answer (`polymorph_02726` in `data/generated_answers.jsonl.gz`). The animation runs through the five parts in turn; click a tab to open that part on its own.
 
-<details open>
-<summary><b>1. Prompt and model</b></summary>
-<br>
-<img src="docs/1_prompt.png" width="840" alt="Prompt and model">
-</details>
-
-<details>
-<summary><b>2. The model writes the crystal as text</b></summary>
-<br>
-<img src="docs/2_answer.gif" width="840" alt="Answer written token by token, with the decoded crystal">
-</details>
-
-<details>
-<summary><b>3. EquFlashV2 relaxation</b></summary>
-<br>
-<img src="docs/3_relaxation.gif" width="840" alt="EquFlashV2 relaxation in 47 FIRE steps">
-</details>
-
-<details>
-<summary><b>4. Stability, novelty and DFT results</b></summary>
-<br>
-<img src="docs/4_results.gif" width="840" alt="Stability, novelty and DFT results of this crystal">
-</details>
-
-<details>
-<summary><b>5. Screening counts across the paper</b></summary>
-<br>
-<img src="docs/5_counts.png" width="840" alt="Screening counts across the paper">
-</details>
+<p align="center"><a href="docs/parts/1_prompt.png"><img src="docs/tabs/tab1.gif" width="19.8%" alt="1 Prompt"></a><a href="docs/parts/2_answer.gif"><img src="docs/tabs/tab2.gif" width="19.8%" alt="2 Crystal as text"></a><a href="docs/parts/3_relaxation.gif"><img src="docs/tabs/tab3.gif" width="19.8%" alt="3 Relaxation"></a><a href="docs/parts/4_results.gif"><img src="docs/tabs/tab4.gif" width="19.8%" alt="4 Results"></a><a href="docs/parts/5_counts.png"><img src="docs/tabs/tab5.gif" width="19.8%" alt="5 Counts"></a><br><img src="docs/animation.gif" width="99%" alt="The model writes the Cmcm SrZrS3 crystal as text, EquFlashV2 relaxes it, and the DFT results and screening counts follow"></p>
 
 ## Repository layout
 
@@ -80,7 +52,7 @@ promat/
 |-- tests/                          unit tests of the code and the released data
 |-- scripts/                        sft_lora.py, dpo_lora.py, generate_vllm.py, merge_lora.py
 |-- notebooks/                      eight notebooks, committed with outputs
-|-- docs/                           the five parts of the animation
+|-- docs/                           animation.gif, tabs/ and parts/
 `-- data/
     |-- generated_answers.jsonl.gz  all 21,568 answers
     |-- new_354/  new_354.csv       the 354 new structures
