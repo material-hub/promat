@@ -4,8 +4,8 @@
 
 The pairs folder holds train.jsonl and val.jsonl; each row holds `prompt`, `chosen` and `rejected` (answer texts). The LoRA (r = 16, alpha = 32 on the
 attention and MLP projections of the language model) and the prompt rendering are those of scripts/sft_lora.py: the
-chat template with enable_thinking=False. The reference model is the base with the adapter disabled (the PEFT path of
-TRL), so one copy of the model is loaded. Training stops STOP_MIN minutes after the start with a checkpoint and resumes
+chat template with enable_thinking=False. TRL loads one copy of the base model in its PEFT path. The adapter is disabled
+for the reference model. Training stops STOP_MIN minutes after the start with a checkpoint and resumes
 from the newest checkpoint in --out; final/ is written at the end of training.
 """
 import argparse

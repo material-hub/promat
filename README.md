@@ -33,7 +33,7 @@ polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
 
 Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals.
 
-The Cmcm SrZrS₃ answer (`polymorph_02726` in `data/generated_answers.jsonl.gz`) in six panels; panel f counts all answers. The animation fills the panels in order; click a tab to open one panel on its own.
+The Cmcm SrZrS₃ answer (`polymorph_02726` in `data/generated_answers.jsonl.gz`) in six panels; panel f counts all answers. The animation shows the panels in order. Each tab opens one panel.
 
 <p align="center">
 <a href="docs/parts/a_prompt.gif"><b>a Prompt</b></a> &nbsp;|&nbsp;
@@ -73,8 +73,7 @@ promat/
 
 The adapters are attached to release v1.0 (see Model).
 
-<details>
-<summary><h2>Installation and tests</h2></summary>
+## Installation and tests
 
 ```bash
 git clone https://github.com/material-hub/promat && cd promat
@@ -84,12 +83,9 @@ pytest                      # a few seconds on a CPU
 
 The tests cover the crystal text format (`promat/formatb.py`), the training rows (`promat/data.py`) and the released data: the counts 21,568, 21,539, 14,928, 1,805 and 354 of the paper, the 354 structure files, the six absorbers and the three dynamically stable compounds. GitHub Actions runs them with Python 3.11, 3.12 and 3.13 on every push.
 
-</details>
+## Notebooks
 
-<details>
-<summary><h2>Notebooks</h2></summary>
-
-The first six form a chain: run them from `notebooks/` in this order, each one reads the `results/` folder of the one before. `structure_matching` and `screening_funnel` read only `data/`. All are committed with the outputs of one run.
+The first six notebooks run from `notebooks/` in the order listed. After the first notebook, each reads the previous notebook's `results/` folder. `structure_matching` and `screening_funnel` read only `data/`. All are committed with the outputs of one run.
 
 | Notebook | What it does |
 |---|---|
@@ -104,10 +100,7 @@ The first six form a chain: run them from `notebooks/` in this order, each one r
 
 `finetune_lora` and `generate_crystals` need a GPU with 40 GB, `equflash_hull` and `phonons_elastic_md` need a GPU for EquFlashV2, and the others run on a CPU.
 
-</details>
-
-<details>
-<summary><h2>Data</h2></summary>
+## Data
 
 - `data/generated_answers.jsonl.gz`: all 21,568 answers of the two prompt sets, one JSON row each, with the prompt and its seed, the answer text, validity, the EquFlashV2 energy above hull and relaxed cell, and a flag for the 354 new structures.
 - `data/new_354/` and `data/new_354.csv`: the 354 generated structures absent from the five databases, as EquFlashV2-relaxed cells, with formula, prompt set, class (new polymorph or new prototype), space group at 0.1 Å, EquFlashV2 E_hull and the id of the PBEsol candidate where one exists.
@@ -117,10 +110,7 @@ The first six form a chain: run them from `notebooks/` in this order, each one r
 
 A structure absent from these databases can have an earlier report: Cmcm SrZrS₃ matches two NOMAD entries (Supplementary Note 6 of the paper).
 
-</details>
-
-<details>
-<summary><h2>Model</h2></summary>
+## Model
 
 The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, each merged before the next one is applied. The adapters are attached to release v1.0 of this repository.
 
@@ -130,12 +120,9 @@ The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, e
 | `adapter_2_expert_iteration.tar` | expert iteration, step 238 | model merged with adapter 1 |
 | `adapter_3_preference.tar` | direct preference optimization, step 30 | model merged with adapters 1 and 2 |
 
-`python scripts/merge_lora.py --base <model> --lora <adapter folder> --out <merged model>` merges one adapter, so three calls give the model of the paper (23 GB).
+`python scripts/merge_lora.py --base <model> --lora <adapter folder> --out <merged model>` merges one adapter. Three calls produce the paper's model (23 GB).
 
-</details>
-
-<details>
-<summary><h2>Reproducing the paper</h2></summary>
+## Reproducing the paper
 
 | Result | Where |
 |---|---|
@@ -148,32 +135,21 @@ The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, e
 | Structure matching (Supplementary Note 6) | `structure_matching` |
 | Phonons, elastic tensors, native defects and molecular dynamics of the three stable compounds | `phonons_elastic_md` and the files in `data/` |
 
-</details>
-
-<details>
-<summary><h2>Environments</h2></summary>
+## Environments
 
 - **llm** (`finetune_lora`, `generate_crystals`, `scripts/`): `requirements-llm.txt`; `scripts/generate_vllm.py` also needs `vllm`.
 - **mlip** (the other notebooks): `requirements-mlip.txt` and the EquFlashV2 environment of GGNN (https://github.com/SamsungDS/GGNN).
 
 Model paths are read from the environment variables `PROMAT_BASE` (Gemma 4 12B), `PROMAT_MODEL` (the merged model), `PROMAT_ADAPTER` (an optional adapter) and `EQUFLASH_HOME` (folder with `GGNN/` and `ckpt/equflashv2-45M-oam.pt`). The Materials Project data come from its public release files, with no API key.
 
-</details>
-
-<details>
-<summary><h2>Citation</h2></summary>
+## Citation
 
 `CITATION.cff` gives the citation of this repository and of the paper.
 
-</details>
+## References
 
 <details>
-<summary><h2>References</h2></summary>
-
-The databases, models and software used in this work. Click a group to open it.
-
-<details>
-<summary><b>Databases</b></summary>
+<summary>Databases</summary>
 
 - **Materials Project**
   - A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek et al., Commentary: The Materials Project: A materials genome approach to accelerating materials innovation, APL Mater. 1, 011002 (2013). https://doi.org/10.1063/1.4812323
@@ -190,7 +166,7 @@ The databases, models and software used in this work. Click a group to open it.
 </details>
 
 <details>
-<summary><b>Language model and training</b></summary>
+<summary>Language model and training</summary>
 
 - **Gemma 4**
   - Gemma Team, Gemma 4 technical report, arXiv:2607.02770 (2026).
@@ -213,7 +189,7 @@ The databases, models and software used in this work. Click a group to open it.
 </details>
 
 <details>
-<summary><b>Machine-learned interatomic potentials</b></summary>
+<summary>Machine-learned interatomic potentials</summary>
 
 - **EquFlashV2 (GGNN)**
   - H. Cho, G. Kim, H. Kim, H. Lee, S. Song, J. Jang et al., GGNN: geometric graph neural network force fields with the EquFlash and EquFlashV2 models (2026). https://github.com/SamsungDS/GGNN
@@ -228,7 +204,7 @@ The databases, models and software used in this work. Click a group to open it.
 </details>
 
 <details>
-<summary><b>DFT</b></summary>
+<summary>DFT</summary>
 
 - **Quantum ESPRESSO**
   - P. Giannozzi, S. Baroni, N. Bonini, M. Calandra et al., QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials, J. Phys.: Condens. Matter 21, 395502 (2009). https://doi.org/10.1088/0953-8984/21/39/395502
@@ -247,7 +223,7 @@ The databases, models and software used in this work. Click a group to open it.
 </details>
 
 <details>
-<summary><b>Analysis software</b></summary>
+<summary>Analysis software</summary>
 
 - **pymatgen**
   - S. P. Ong, W. D. Richards, A. Jain et al., Python Materials Genomics (pymatgen): A robust, open-source python library for materials analysis, Comput. Mater. Sci. 68, 314 (2013). https://doi.org/10.1016/j.commatsci.2012.10.028
@@ -268,18 +244,13 @@ The databases, models and software used in this work. Click a group to open it.
 </details>
 
 <details>
-<summary><b>Computing</b></summary>
+<summary>Computing</summary>
 
 - **Polaris, Argonne Leadership Computing Facility**
   - Argonne Leadership Computing Facility, Polaris machine overview (2026). https://docs.alcf.anl.gov/polaris/
 
 </details>
 
-</details>
-
-<details>
-<summary><h2>Licence</h2></summary>
+## Licence
 
 The code and the adapters are released under the Apache License 2.0 (`LICENSE`), the licence of Gemma 4. The files in `data/` are released under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
-
-</details>

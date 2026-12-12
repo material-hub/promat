@@ -2,8 +2,8 @@
 
     python scripts/merge_lora.py --base <model> --lora <adapter folder> --out <merged model>
 
-The base is loaded with the same Auto class TRL used for training, so the adapter's module names
-(model.language_model.layers.*) match. Every non-weight file of the base (config, tokenizer, chat template,
+The base is loaded with the Auto class TRL used for training. The adapter's
+module names (model.language_model.layers.*) match those of the base. Every non-weight file of the base (config, tokenizer, chat template,
 processor) is copied next to the merged weights.
 """
 import argparse
