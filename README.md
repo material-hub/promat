@@ -4,9 +4,13 @@
 
 [![tests](https://github.com/material-hub/promat/actions/workflows/tests.yml/badge.svg)](https://github.com/material-hub/promat/actions/workflows/tests.yml)
 [![adapters](https://img.shields.io/badge/adapters-v1.0-0891B2)](https://github.com/material-hub/promat/releases/tag/v1.0)
+[![model](https://img.shields.io/badge/model-Hugging%20Face-0891B2)](https://huggingface.co/Habibur1003266/PROMAT)
+[![demo](https://img.shields.io/badge/demo-Hugging%20Face%20Space-0891B2)](https://huggingface.co/spaces/Habibur1003266/PROMAT)
 [![license](https://img.shields.io/badge/license-Apache--2.0-15803D)](LICENSE)
 
-PROMAT is the Gemma 4 12B language model, fine-tuned with low-rank adapters on 110,728 Materials Project crystals. Given a composition and a space group, it writes a crystal as lattice parameters, elements and fractional coordinates. In the paper's search for solar absorbers, 354 of its 21,568 answers lie near the hull and are absent from five crystal databases, six of them meet the PBEsol and HSE06 criteria, and three are dynamically stable. This repository holds the code, the notebooks, the adapters and the structures of that search.
+**Live demo:** https://huggingface.co/spaces/Habibur1003266/PROMAT. Enter a formula and a space group, and PROMAT writes the crystal in the browser.
+
+PROMAT is the Gemma 4 12B language model, fine-tuned with low-rank adapters on 110,728 Materials Project crystals. Given a composition and a space group, it writes a crystal as lattice parameters, elements and fractional coordinates. In the paper's search for solar absorbers, 354 of its 21,568 answers lie near the hull and are absent from five crystal databases, six of them meet the PBEsol and HSE06 criteria, and three are dynamically stable. This repository holds the code, the notebooks, the adapters and the structures of that search. The merged model is on [Hugging Face](https://huggingface.co/Habibur1003266/PROMAT).
 
 <p align="center">
 <a href="docs/parts/a_prompt.gif"><b>a Prompt</b></a> &nbsp;|&nbsp;
@@ -29,7 +33,7 @@ pip install -e ".[test]"    # the promat package, pymatgen and pytest
 pytest                      # a few seconds on a CPU
 ```
 
-The tests cover the crystal text format (`promat/formatb.py`), the training rows (`promat/data.py`) and the released data: the counts 21,568, 21,539, 14,928, 1,805 and 354 of the paper, the 354 structure files, the six absorbers and the three dynamically stable compounds. GitHub Actions runs them with Python 3.11, 3.12 and 3.13 on every push. Generation also needs `pip install -r requirements-llm.txt`, the merged model (see Model) and a GPU with 40 GB.
+The tests cover the crystal text format (`promat/formatb.py`), the training rows (`promat/data.py`) and the released data: the counts 21,568, 21,539, 14,928, 1,805 and 354 of the paper, the 354 structure files, the six absorbers and the three dynamically stable compounds. GitHub Actions runs them with Python 3.11, 3.12 and 3.13 on every push. Generation also needs `pip install -r requirements-llm.txt` and a GPU with 40 GB.
 
 ## Use
 
@@ -39,7 +43,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 from promat.data import ASK
 from promat.formatb import to_structure
 
-MODEL = "<merged model>"                                   # see Model
+MODEL = "Habibur1003266/PROMAT"                            # 23 GB, downloaded from Hugging Face on first use
 tok = AutoTokenizer.from_pretrained(MODEL)
 model = AutoModelForCausalLM.from_pretrained(MODEL, dtype=torch.bfloat16, device_map="cuda:0")
 
@@ -140,7 +144,10 @@ A structure absent from these databases can have an earlier report: Cmcm SrZrSâ‚
 
 ## Model
 
-The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, each merged before the next one is applied. The adapters are attached to release v1.0 of this repository.
+The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, each merged before the next one is applied. The merged model is at https://huggingface.co/Habibur1003266/PROMAT. The adapters are attached to release v1.0 of this repository.
+
+<details>
+<summary>The three adapters and how to merge them</summary>
 
 | File | Training stage | Base |
 |---|---|---|
@@ -150,7 +157,12 @@ The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, e
 
 `python scripts/merge_lora.py --base <model> --lora <adapter folder> --out <merged model>` merges one adapter. Three calls produce the paper's model (23 GB).
 
+</details>
+
 ## Reproducing the paper
+
+<details>
+<summary>Where each result of the paper is computed</summary>
 
 | Result | Where |
 |---|---|
@@ -162,6 +174,8 @@ The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, e
 | The 23 PBEsol candidates (Table S4) and the six of Table I | `candidates_23`, `data/candidates_23.csv` |
 | Structure matching (Supplementary Note 6) | `structure_matching` |
 | Phonons, elastic tensors, native defects and molecular dynamics of the three stable compounds | `phonons_elastic_md` and the files in `data/` |
+
+</details>
 
 ## Environments
 
