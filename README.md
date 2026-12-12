@@ -1,8 +1,59 @@
 # PROMAT
 
-[![tests](https://github.com/material-hub/promat/actions/workflows/tests.yml/badge.svg)](https://github.com/material-hub/promat/actions/workflows/tests.yml)
+**A fine-tuned language model that writes crystal structures from text prompts**
 
-PROMAT is a text-based crystal generator: the Gemma 4 12B language model, fine-tuned with low-rank adapters on 110,728 Materials Project crystals, writes a crystal as lattice parameters, elements and fractional coordinates. This repository holds the code, the notebooks, the adapters and the structures of the paper's solar-absorber search.
+[![tests](https://github.com/material-hub/promat/actions/workflows/tests.yml/badge.svg)](https://github.com/material-hub/promat/actions/workflows/tests.yml)
+[![adapters](https://img.shields.io/badge/adapters-v1.0-0891B2)](https://github.com/material-hub/promat/releases/tag/v1.0)
+[![license](https://img.shields.io/badge/license-Apache--2.0-15803D)](LICENSE)
+
+PROMAT is the Gemma 4 12B language model, fine-tuned with low-rank adapters on 110,728 Materials Project crystals. Given a composition and a space group, it writes a crystal as lattice parameters, elements and fractional coordinates. In the paper's search for solar absorbers, 354 of its 21,568 answers lie near the hull and are absent from five crystal databases, six of them meet the PBEsol and HSE06 criteria, and three are dynamically stable. This repository holds the code, the notebooks, the adapters and the structures of that search.
+
+<p align="center">
+<a href="docs/parts/a_prompt.gif"><b>a Prompt</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/b_answer.gif"><b>b Answer as text</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/c_crystal.gif"><b>c Crystal</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/d_relaxation.gif"><b>d Relaxation</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/e_results.gif"><b>e Results</b></a> &nbsp;|&nbsp;
+<a href="docs/parts/f_counts.gif"><b>f Counts</b></a>
+</p>
+
+<p align="center"><img src="docs/animation.gif" width="900" alt="The prompt, the answer written as text, the crystal read from it, its EquFlashV2 relaxation, its DFT results and the counts over all answers"></p>
+
+(a) The prompt for SrZrS₃ in space group Cmcm (`polymorph_02726` in `data/generated_answers.jsonl.gz`). (b) PROMAT writes the answer as text, 230 tokens. (c) The crystal read from the text: post-perovskite ZrS₆ layers with Sr between them. (d) EquFlashV2 relaxes the atoms and the cell in 47 FIRE steps to 0.011 eV/atom above the hull. (e) Its database check, PBEsol stability and HSE06 band gap. (f) Counts over all answers, from 21,539 decoded crystals to three dynamically stable compounds. Each link above the animation opens one panel.
+
+## Install
+
+```bash
+git clone https://github.com/material-hub/promat && cd promat
+pip install -e ".[test]"    # the promat package, pymatgen and pytest
+pytest                      # a few seconds on a CPU
+```
+
+The tests cover the crystal text format (`promat/formatb.py`), the training rows (`promat/data.py`) and the released data: the counts 21,568, 21,539, 14,928, 1,805 and 354 of the paper, the 354 structure files, the six absorbers and the three dynamically stable compounds. GitHub Actions runs them with Python 3.11, 3.12 and 3.13 on every push. Generation also needs `pip install -r requirements-llm.txt`, the merged model (see Model) and a GPU with 40 GB.
+
+## Use
+
+```python
+import torch
+from transformers import AutoModelForCausalLM, AutoTokenizer
+from promat.data import ASK
+from promat.formatb import to_structure
+
+MODEL = "<merged model>"                                   # see Model
+tok = AutoTokenizer.from_pretrained(MODEL)
+model = AutoModelForCausalLM.from_pretrained(MODEL, dtype=torch.bfloat16, device_map="cuda:0")
+
+prompt = f"Write a crystal structure with the composition SrZrS3. Space group Cmcm (number 63). {ASK}"
+text = tok.apply_chat_template([{"role": "user", "content": prompt}], tokenize=False,
+                               add_generation_prompt=True, enable_thinking=False)
+ids = tok(text, return_tensors="pt", add_special_tokens=False).to("cuda:0")
+out = model.generate(**ids, do_sample=True, temperature=1.0, top_p=0.9, max_new_tokens=1024)
+answer = tok.decode(out[0, ids["input_ids"].shape[1]:], skip_special_tokens=True)
+to_structure(answer).to(filename="SrZrS3.cif")             # raises ValueError if the text is not a crystal
+```
+
+- A prompt names a composition or a set of elements, and a space group. It can add the number of atoms in the cell, a band gap window and a density, as in `promat/data.py`.
+- Sampling gives a different answer each time. The `generate_crystals` notebook draws eight answers per prompt for ZnSiP₂ and CuBiS₂ and keeps those with the prompted formula and space group and no atoms closer than 0.5 Å.
 
 ## Framework
 
@@ -19,7 +70,7 @@ polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
 1,805 near-hull crystals
    |
    v  absent from Materials Project, LeMat-Bulk, Alexandria PBE/PBEsol, OQMD
-354 new structures
+354 structures in none of the five
    |
    v  PBEsol relaxation
 23 candidates
@@ -32,19 +83,6 @@ polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
 ```
 
 Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals.
-
-The Cmcm SrZrS₃ answer (`polymorph_02726` in `data/generated_answers.jsonl.gz`) in six panels; panel f counts all answers. The animation shows the panels in order. Each tab opens one panel.
-
-<p align="center">
-<a href="docs/parts/a_prompt.gif"><b>a Prompt</b></a> &nbsp;|&nbsp;
-<a href="docs/parts/b_answer.gif"><b>b Answer as text</b></a> &nbsp;|&nbsp;
-<a href="docs/parts/c_crystal.gif"><b>c Crystal</b></a> &nbsp;|&nbsp;
-<a href="docs/parts/d_relaxation.gif"><b>d Relaxation</b></a> &nbsp;|&nbsp;
-<a href="docs/parts/e_results.gif"><b>e Results</b></a> &nbsp;|&nbsp;
-<a href="docs/parts/f_counts.gif"><b>f Counts</b></a>
-</p>
-
-<p align="center"><img src="docs/animation.gif" width="900" alt="The prompt, the answer written as text, the crystal read from it, its EquFlashV2 relaxation, its DFT results and the counts over all answers"></p>
 
 ## Repository layout
 
@@ -72,16 +110,6 @@ promat/
 ```
 
 The adapters are attached to release v1.0 (see Model).
-
-## Installation and tests
-
-```bash
-git clone https://github.com/material-hub/promat && cd promat
-pip install -e ".[test]"    # the promat package, pymatgen and pytest
-pytest                      # a few seconds on a CPU
-```
-
-The tests cover the crystal text format (`promat/formatb.py`), the training rows (`promat/data.py`) and the released data: the counts 21,568, 21,539, 14,928, 1,805 and 354 of the paper, the 354 structure files, the six absorbers and the three dynamically stable compounds. GitHub Actions runs them with Python 3.11, 3.12 and 3.13 on every push.
 
 ## Notebooks
 
