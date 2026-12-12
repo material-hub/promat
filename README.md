@@ -117,6 +117,9 @@ The adapters are attached to release v1.0 (see Model).
 
 ## Notebooks
 
+<details>
+<summary>The eight notebooks and their order</summary>
+
 The first six notebooks run from `notebooks/` in the order listed. After the first notebook, each reads the previous notebook's `results/` folder. `structure_matching` and `screening_funnel` read only `data/`. All are committed with the outputs of one run.
 
 | Notebook | What it does |
@@ -131,6 +134,8 @@ The first six notebooks run from `notebooks/` in the order listed. After the fir
 | `screening_funnel` | All 21,568 answers of the paper: decoding, the counts of the screening flow and the 354 new structures |
 
 `finetune_lora` and `generate_crystals` need a GPU with 40 GB, `equflash_hull` and `phonons_elastic_md` need a GPU for EquFlashV2, and the others run on a CPU.
+
+</details>
 
 ## Data
 
