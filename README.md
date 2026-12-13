@@ -10,6 +10,10 @@
 
 **Live demo:** https://huggingface.co/spaces/Habibur1003266/PROMAT. Enter a formula and a space group, and PROMAT writes the crystal in the browser.
 
+<p align="center"><img src="docs/demo.gif" width="900" alt="The demo page: a formula and a space group are entered, PROMAT writes four answers, and the page draws and checks each one"></p>
+
+The demo page in use. BaZrS₃ in space group Pnma is entered, PROMAT writes four answers, and the page draws each crystal and checks its formula, space group and shortest distance. The answers are those of the live model, and the wait for the GPU, about 40 s, is cut short in the recording.
+
 PROMAT is the Gemma 4 12B language model, fine-tuned with low-rank adapters on 110,728 Materials Project crystals. Given a composition and a space group, it writes a crystal as lattice parameters, elements and fractional coordinates. In the paper's search for solar absorbers, 354 of its 21,568 answers lie near the hull and are absent from five crystal databases, six of them meet the PBEsol and HSE06 criteria, and three are dynamically stable. This repository holds the code, the notebooks, the adapters and the structures of that search. The merged model is on [Hugging Face](https://huggingface.co/Habibur1003266/PROMAT).
 
 <p align="center">
@@ -103,7 +107,7 @@ promat/
 |-- tests/                          unit tests of the code and the released data
 |-- scripts/                        sft_lora.py, dpo_lora.py, generate_vllm.py, merge_lora.py
 |-- notebooks/                      eight notebooks, committed with outputs
-|-- docs/                           animation.gif and parts/ (one GIF per panel)
+|-- docs/                           animation.gif, parts/ (one GIF per panel) and demo.gif (the demo page)
 `-- data/
     |-- generated_answers.jsonl.gz  all 21,568 answers
     |-- new_354/  new_354.csv       the 354 new structures
