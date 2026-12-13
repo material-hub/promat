@@ -1,6 +1,6 @@
-# PROMAT
+# PROMAT: crystal structure generation with a fine-tuned Gemma language model
 
-**A fine-tuned language model that writes crystal structures from text prompts**
+PROMAT is a Gemma 4 12B large language model (LLM) fine-tuned to generate crystal structures. Given a chemical formula and a space group, it writes the crystal as text: lattice parameters, elements and fractional coordinates.
 
 [![tests](https://github.com/material-hub/promat/actions/workflows/tests.yml/badge.svg)](https://github.com/material-hub/promat/actions/workflows/tests.yml)
 [![adapters](https://img.shields.io/badge/adapters-v1.0-0891B2)](https://github.com/material-hub/promat/releases/tag/v1.0)
@@ -10,11 +10,11 @@
 
 **Live demo:** https://huggingface.co/spaces/Habibur1003266/PROMAT. Enter a formula and a space group, and PROMAT writes the crystal in the browser.
 
-<p align="center"><img src="docs/demo.webp" width="900" alt="The demo page: a formula and a space group are entered, PROMAT writes four answers, and the page draws and checks each one"></p>
+<p align="center"><img src="docs/demo.webp" width="900" alt="PROMAT demo page: the formula BaZrS3 and the space group Pnma are entered, the language model writes four crystal structures, and the page draws and checks each one"></p>
 
 The demo page in use. BaZrS₃ in space group Pnma is entered, PROMAT writes four answers, and the page draws each crystal and checks its formula, space group and shortest distance. The answers are those of the live model, and the wait for the GPU, about 40 s, is cut short in the recording.
 
-PROMAT is the Gemma 4 12B language model, fine-tuned with low-rank adapters on 110,728 Materials Project crystals. Given a composition and a space group, it writes a crystal as lattice parameters, elements and fractional coordinates. In the paper's search for solar absorbers, 354 of its 21,568 answers lie near the hull and are absent from five crystal databases, six of them meet the PBEsol and HSE06 criteria, and three are dynamically stable. This repository holds the code, the notebooks, the adapters and the structures of that search. The merged model is on [Hugging Face](https://huggingface.co/Habibur1003266/PROMAT).
+PROMAT is fine-tuned with low-rank adapters (LoRA) on 110,728 Materials Project crystals. In the paper's search for solar absorbers, 354 of its 21,568 answers lie near the hull and are absent from five crystal databases, six of them meet the PBEsol and HSE06 criteria, and three are dynamically stable. This repository holds the code, the notebooks, the adapters and the structures of that search. The merged model is on [Hugging Face](https://huggingface.co/Habibur1003266/PROMAT).
 
 <p align="center">
 <a href="docs/parts/a_prompt.gif"><b>a Prompt</b></a> &nbsp;|&nbsp;
@@ -25,7 +25,7 @@ PROMAT is the Gemma 4 12B language model, fine-tuned with low-rank adapters on 1
 <a href="docs/parts/f_counts.gif"><b>f Counts</b></a>
 </p>
 
-<p align="center"><img src="docs/animation.gif" width="900" alt="The prompt, the answer written as text, the crystal read from it, its EquFlashV2 relaxation, its DFT results and the counts over all answers"></p>
+<p align="center"><img src="docs/animation.gif" width="900" alt="PROMAT writes post-perovskite SrZrS3 in space group Cmcm: the prompt, the answer as text, the crystal read from it, its EquFlashV2 relaxation, its DFT results and the counts over all answers"></p>
 
 (a) The prompt for SrZrS₃ in space group Cmcm (`polymorph_02726` in `data/generated_answers.jsonl.gz`). (b) PROMAT writes the answer as text, 230 tokens. (c) The crystal read from the text: post-perovskite ZrS₆ layers with Sr between them. (d) EquFlashV2 relaxes the atoms and the cell in 47 FIRE steps to 0.011 eV/atom above the hull. (e) Its database check, PBEsol stability and HSE06 band gap. (f) Counts over all answers, from 21,539 decoded crystals to three dynamically stable compounds. Each link above the animation opens one panel.
 
@@ -39,7 +39,7 @@ pytest                      # a few seconds on a CPU
 
 The tests cover the crystal text format (`promat/formatb.py`), the training rows (`promat/data.py`) and the released data: the counts 21,568, 21,539, 14,928, 1,805 and 354 of the paper, the 354 structure files, the six absorbers and the three dynamically stable compounds. GitHub Actions runs them with Python 3.11, 3.12 and 3.13 on every push. Generation also needs `pip install -r requirements-llm.txt` and a GPU with 40 GB.
 
-## Use
+## Generate a crystal structure
 
 ```python
 import torch
@@ -63,7 +63,7 @@ to_structure(answer).to(filename="SrZrS3.cif")             # raises ValueError i
 - A prompt names a composition or a set of elements, and a space group. It can add the number of atoms in the cell, a band gap window and a density, as in `promat/data.py`.
 - Sampling gives a different answer each time. The `generate_crystals` notebook draws eight answers per prompt for ZnSiP₂ and CuBiS₂ and keeps those with the prompted formula and space group and no atoms closer than 0.5 Å.
 
-## Framework
+## Workflow: crystal generation and solar absorber screening
 
 ```
 Materials Project crystals (110,728)
@@ -141,7 +141,7 @@ The first six notebooks run from `notebooks/` in the order listed. After the fir
 
 </details>
 
-## Data
+## Data: generated crystal structures
 
 - `data/generated_answers.jsonl.gz`: all 21,568 answers of the two prompt sets, one JSON row each, with the prompt and its seed, the answer text, validity, the EquFlashV2 energy above hull and relaxed cell, and a flag for the 354 new structures.
 - `data/new_354/` and `data/new_354.csv`: the 354 generated structures absent from the five databases, as EquFlashV2-relaxed cells, with formula, prompt set, class (new polymorph or new prototype), space group at 0.1 Å, EquFlashV2 E_hull and the id of the PBEsol candidate where one exists.
@@ -151,7 +151,7 @@ The first six notebooks run from `notebooks/` in the order listed. After the fir
 
 A structure absent from these databases can have an earlier report: Cmcm SrZrS₃ matches two NOMAD entries (Supplementary Note 6 of the paper).
 
-## Model
+## Model and LoRA adapters
 
 The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, each merged before the next one is applied. The merged model is at https://huggingface.co/Habibur1003266/PROMAT. The adapters are attached to release v1.0 of this repository.
 

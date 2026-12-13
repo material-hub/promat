@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "promat"
 version = "1.0"
-description = "PROMAT: a fine-tuned Gemma 4 language model that writes crystal structures as text"
+description = "PROMAT: crystal structure generation with a fine-tuned Gemma 4 language model"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
