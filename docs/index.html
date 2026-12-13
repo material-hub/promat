@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROMAT: crystal structure generation with a fine-tuned Gemma 4 language model</title>
+<meta name="description" content="PROMAT is a Gemma 4 12B language model fine-tuned on 110,728 Materials Project crystals. It writes a crystal structure as text from a chemical formula and a space group. Code, model, demo and data.">
+<link rel="canonical" href="https://material-hub.github.io/promat/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PROMAT: crystal structure generation with a fine-tuned Gemma 4 language model">
+<meta property="og:description" content="A Gemma 4 12B language model that writes a crystal structure as text from a chemical formula and a space group. Code, model, demo and data.">
+<meta property="og:url" content="https://material-hub.github.io/promat/">
+<meta property="og:image" content="https://material-hub.github.io/promat/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"PROMAT","description":"A Gemma 4 12B language model fine-tuned on 110,728 Materials Project crystals to write crystal structures as text from a chemical formula and a space group.","url":"https://material-hub.github.io/promat/","codeRepository":"https://github.com/material-hub/promat","programmingLanguage":"Python","license":"https://www.apache.org/licenses/LICENSE-2.0","author":[{"@type":"Person","name":"Md Habibur Rahman"},{"@type":"Person","name":"Ahmad Ahmad"}],"keywords":"crystal structure generation, large language model, Gemma, LoRA, Materials Project, solar absorber, SrZrS3"}
+</script>
+<style>
+:root{--bg:#0a0f14;--card:#101820;--line:#1e2a35;--ink:#e8eef2;--dim:#9fb0bd;--cyan:#2cc0de;--pink:#e06aa8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Arial Narrow","Archivo Narrow",Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:44px 22px 70px}
+h1{font-size:54px;line-height:1.05;margin:0 0 6px;font-weight:400}
+.sub{font-size:28px;line-height:1.2;margin:0 0 18px;color:var(--cyan)}
+h2{font-size:28px;font-weight:400;margin:54px 0 12px}
+p{margin:0 0 14px}
+a{color:var(--cyan)}
+.lede{font-size:21px;max-width:820px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 8px}
+.links a{display:inline-block;padding:11px 20px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none}
+.links a.main{background:var(--cyan);border-color:var(--cyan);color:#04222b}
+.links a:hover{border-color:var(--cyan)}
+figure{margin:18px 0 0}
+img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+figcaption,.dim{color:var(--dim);font-size:16px;margin-top:10px}
+pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;margin:0 0 14px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em}
+ol.steps{list-style:none;padding:0;margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+ol.steps li{display:flex;gap:18px;align-items:baseline;padding:12px 18px;background:var(--card);border-top:1px solid var(--line)}
+ol.steps li:first-child{border-top:0}
+ol.steps b{flex:0 0 96px;font-weight:400;font-size:24px;color:var(--pink);text-align:right;font-variant-numeric:tabular-nums}
+footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:16px}
+@media (max-width:600px){h1{font-size:40px}.sub{font-size:22px}body{font-size:17px}ol.steps b{flex-basis:70px;font-size:20px}}
+</style>
+</head>
+<body>
+<main>
+<h1>PROMAT</h1>
+<p class="sub">Crystal structure generation with a fine-tuned Gemma 4 language model</p>
+<p class="lede">PROMAT is a Gemma 4 12B large language model (LLM) fine-tuned with low-rank adapters (LoRA) on 110,728 Materials Project crystals. Given a chemical formula and a space group, it writes the crystal as text: lattice parameters, elements and fractional coordinates.</p>
+<p class="links">
+<a class="main" href="https://github.com/material-hub/promat">PROMAT code and data on GitHub</a>
+<a href="https://huggingface.co/Habibur1003266/PROMAT">PROMAT model on Hugging Face</a>
+<a href="https://huggingface.co/spaces/Habibur1003266/PROMAT">PROMAT demo</a>
+</p>
+
+<h2>The demo</h2>
+<p>The <a href="https://huggingface.co/spaces/Habibur1003266/PROMAT">demo page</a> takes a formula and a space group, asks PROMAT for up to eight answers, draws each crystal and checks its formula, space group and shortest distance.</p>
+<figure>
+<img src="demo.webp" width="1680" height="1050" alt="PROMAT demo page: the formula BaZrS3 and the space group Pnma are entered, the language model writes four crystal structures, and the page draws and checks each one">
+<figcaption>BaZrS<sub>3</sub> in space group <i>Pnma</i>. The answers are those of the live model, and the wait for the GPU, about 40 s, is cut short in the recording.</figcaption>
+</figure>
+
+<h2>Prompt and answer</h2>
+<p>A prompt names a composition or a set of elements, and a space group. It can add the number of atoms in the cell, a band gap window and a density.</p>
+<pre>Write a crystal structure with the composition SrZrS3. Space group Cmcm (number 63).
+Answer with the lattice lengths in angstrom and the angles in degrees,
+then each atom's element and fractional coordinates, one per line.</pre>
+<p>The answer is plain text, which <code>promat.formatb.to_structure</code> reads into a pymatgen <code>Structure</code> and a CIF file.</p>
+<pre>6.69 6.69 9.98        a b c in angstrom
+90.0 90.0 145.6       alpha beta gamma in degrees
+Sr                    element of atom 1
+0.766 0.292 0.065     its fractional coordinates
+...</pre>
+
+<h2>From prompts to solar absorbers</h2>
+<p>The repository holds every step of the solar absorber search of the paper.</p>
+<ol class="steps">
+<li><b>110,728</b><span>Materials Project crystals in the training set</span></li>
+<li><b>21,568</b><span>answers written by PROMAT for the polymorph and family prompts, 21,539 of them decoded as crystals</span></li>
+<li><b>14,928</b><span>valid crystals</span></li>
+<li><b>1,805</b><span>within 0.05 eV/atom of the hull after EquFlashV2 relaxation</span></li>
+<li><b>354</b><span>absent from Materials Project, LeMat-Bulk, Alexandria PBE and PBEsol, and OQMD</span></li>
+<li><b>23</b><span>candidates relaxed with PBEsol</span></li>
+<li><b>6</b><span>absorbers by PBEsol gap, energy above the hull and HSE06 gap</span></li>
+<li><b>3</b><span>dynamically stable by PBEsol phonons: SrZrS<sub>3</sub>, BaCu<sub>2</sub>SnS<sub>4</sub> and BaZrAg<sub>2</sub>Se<sub>4</sub></span></li>
+</ol>
+<figure>
+<img src="animation.gif" width="2400" height="1600" loading="lazy" alt="PROMAT writes post-perovskite SrZrS3 in space group Cmcm: the prompt, the answer as text, the crystal read from it, its EquFlashV2 relaxation, its DFT results and the counts over all answers">
+<figcaption>SrZrS<sub>3</sub> in space group <i>Cmcm</i>: the prompt, the answer as text, the post-perovskite crystal read from it, its EquFlashV2 relaxation, its DFT results and the counts over all answers.</figcaption>
+</figure>
+
+<h2>Install and run</h2>
+<pre>git clone https://github.com/material-hub/promat &amp;&amp; cd promat
+pip install -e ".[test]"
+pytest</pre>
+<p>The <a href="https://github.com/material-hub/promat">GitHub repository</a> has the <code>promat</code> package, eight notebooks, the three LoRA adapters (release v1.0), all 21,568 answers and the 354 structures. Generation needs a GPU with 40 GB; the merged model, 23 GB, is on <a href="https://huggingface.co/Habibur1003266/PROMAT">Hugging Face</a>.</p>
+
+<h2>Citation</h2>
+<p>Md Habibur Rahman and Ahmad Ahmad, &ldquo;Fine-Tuned Large Language Model Guides the Discovery of a Defect-Tolerant SrZrS<sub>3</sub> Solar Absorber.&rdquo; The repository's <a href="https://github.com/material-hub/promat/blob/main/CITATION.cff">CITATION.cff</a> gives the full entry.</p>
+
+<footer>PROMAT is released under the Apache-2.0 licence. <a href="https://github.com/material-hub/promat">github.com/material-hub/promat</a></footer>
+</main>
+</body>
+</html>
