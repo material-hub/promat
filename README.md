@@ -89,10 +89,10 @@ polymorph and family prompts -> 21,539 crystals decoded -> 14,928 valid
 6 absorbers
    |
    v  PBEsol phonons
-3 stable: SrZrS3, BaCu2SnS4, BaZrAg2Se4 -> defects, elastic tensors, molecular dynamics
+3 stable: SrZrS3, Cu2BaSnS4, Ag2BaZrSe4 -> defects, elastic tensors, molecular dynamics
 ```
 
-Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals.
+Counts per prompt set are in Fig. 2a of the paper; the `screening_funnel` notebook reproduces the totals. The data files keep the formula order of pymatgen, where Cu2BaSnS4 is BaCu2SnS4 and Ag2BaZrSe4 is BaZrAg2Se4 or BaZr(AgSe2)2.
 
 ## Repository layout
 
