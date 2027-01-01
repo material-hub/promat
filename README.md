@@ -106,9 +106,10 @@ promat/
 |-- requirements-mlip.txt           EquFlashV2 notebooks
 |-- .github/workflows/tests.yml     runs the tests on every push
 |-- promat/                         formatb.py (crystal <-> text), data.py (training rows)
-|-- tests/                          unit tests of the code and the released data
+|-- tests/                          unit tests of the code, the released data and the benchmark
 |-- scripts/                        sft_lora.py, dpo_lora.py, generate_vllm.py, merge_lora.py
 |-- notebooks/                      eight notebooks, committed with outputs
+|-- benchmark/                      the absorber prompts as a benchmark: answers of three generators, score.py
 |-- docs/                           animation.gif, parts/ (one GIF per panel) demo.webp (the demo page) and index.html (the project page)
 `-- data/
     |-- generated_answers.jsonl.gz  all 21,568 answers
@@ -153,6 +154,18 @@ The first six notebooks run from `notebooks/` in the order listed. After the fir
 
 A structure absent from these databases can have an earlier report: Cmcm SrZrS₃ matches two NOMAD entries (Supplementary Note 6 of the paper).
 
+## Benchmark: the same prompts for other generators
+
+`benchmark/` holds the 21,568 prompts with their seeds, the answers of two other generators and the screening table of each, and `benchmark/score.py` counts every stage. The paper compares the three generators in Table I and Supplementary Note 12.
+
+| Generator | Valid | Within 0.05 eV/atom of the hull | New polymorphs and prototypes |
+|---|---:|---:|---:|
+| PROMAT (final model) | 14,928 | 1,805 | 354 |
+| SFT checkpoint, before expert iteration | 12,029 | 1,298 | 249 |
+| Prototype substitution from Materials Project | 15,981 | 2,024 | 364 |
+
+Prototype substitution gives mostly new compositions on known frameworks, PROMAT gives more new prototypes (185 against 145), and the two sets of new structures share 43 chemical formulas. `benchmark/README.md` describes the files and how to score another generator.
+
 ## Model and LoRA adapters
 
 The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, each merged before the next one is applied. The merged model is at https://huggingface.co/Habibur1003266/PROMAT. The adapters are attached to release v1.0 of this repository.
@@ -182,7 +195,8 @@ The model of the paper is Gemma 4 12B (instruction-tuned) with three adapters, e
 | The model of the paper | adapters of release v1.0, `scripts/merge_lora.py` |
 | The generated answers | `scripts/generate_vllm.py` with the prompts and seeds of `data/generated_answers.jsonl.gz` (T = 1.0, p = 0.9), `generate_crystals` |
 | Screening flow and the 354 new structures (Fig. 2a) | `screening_funnel`, `equflash_hull`, `data/new_354.csv` |
-| The 23 PBEsol candidates (Table S4) and the six of Table I | `candidates_23`, `data/candidates_23.csv` |
+| Comparison of three generators (Table I, Table S12) | `benchmark/score.py`, `benchmark/README.md` |
+| The 23 PBEsol candidates (Table S4) and the six of Table II | `candidates_23`, `data/candidates_23.csv` |
 | Structure matching (Supplementary Note 6) | `structure_matching` |
 | Phonons, elastic tensors, native defects and molecular dynamics of the three stable compounds | `phonons_elastic_md` and the files in `data/` |
 

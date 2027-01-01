@@ -1,0 +1,12 @@
+stage,final_model,sft_checkpoint,substitution
+Structures,21539,21558,17622
+Valid,14928,12029,15981
+Within 0.05 eV/atom of the EquFlashV2 hull,1805,1298,2024
+"Absent from Materials Project, Alex-MP-20 and LeMat-Bulk",1112,803,1522
+Absent from Alexandria and OQMD as well,694,488,1238
+Unique,464,341,967
+New compositions on known frameworks,110,92,603
+New polymorphs,169,129,219
+New prototypes,185,120,145
+New polymorphs and prototypes,354,249,364
+Chemical formulas of the new polymorphs and prototypes,167,132,210
